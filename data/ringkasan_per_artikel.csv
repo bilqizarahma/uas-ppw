@@ -1,0 +1,199 @@
+﻿doi,judul,tahun,jumlah_referensi,sumber_data
+10.1109/icodse.2015.7436992,"Personality classification based on Twitter text using Naive Bayes, KNN and SVM",2016,13,openalex
+10.1109/isemantic.2017.8251874,Performance improvement of support vector machine (SVM) With information gain on categorization of Indonesian news documents,2017,11,openalex
+10.1109/iceltics.2018.8548921,Traffic Condition Information Extraction from Twitter Data,2018,9,openalex
+10.1109/ic3ina.2018.8629522,Text Classification for Sentiment Prediction of Social Media Dataset using Multichannel Convolution Neural Network,2018,11,openalex
+10.1109/sain.2018.8673342,Detecting Emotion on Indonesian Online Chat Text Using Text Sequential Labeling,2018,11,openalex
+10.1088/1742-6596/1008/1/012011,Sentiment analysis system for movie review in Bahasa Indonesia using naive bayes classifier method,2018,4,openalex
+10.1088/1742-6596/971/1/012049,Sentiment analysis: A comparison of deep learning neural network algorithm with SVM and naïve Bayes for Indonesian text,2018,1,openalex
+10.1109/isriti48646.2019.9034653,Indonesian Twitter Data Pre-processing for the Emotion Recognition,2019,16,openalex
+10.1109/icacsis47736.2019.8979733,Effective use of augmentation degree and language model for synonym-based text augmentation on Indonesian text classification,2019,14,openalex
+10.1109/icacsis47736.2019.8979959,Hate speech identification in text written in Indonesian with recurrent neural network,2019,18,openalex
+10.1109/icaicta.2019.8904108,Optimizing Deep Learning for Detection Cyberbullying Text in Indonesian Language,2019,10,openalex
+10.1109/icitacee.2019.8904425,Hierarchical multi-label classification to identify hate speech and abusive language on Indonesian twitter,2019,8,openalex
+10.23919/eecsi48112.2019.8976985,Obtaining reference’s topic congruity in indonesian publications using machine learning approach,2019,12,openalex
+10.1109/iceei47359.2019.8988829,Systemic Risk Document Classification on Indonesian News Articles using Deep Learning and Active Learning,2019,8,openalex
+10.1109/icoict.2019.8835232,"Two stages song subject classification on Indonesian song based on lyrics, genre artist",2019,7,openalex
+10.1109/icoiact46704.2019.8938575,Implementation of naive bayes algorithm for spam comments classification on Instagram,2019,9,openalex
+10.1088/1742-6596/1196/1/012041,Identify abusive and offensive language in indonesian twitter using deep learning approach,2019,10,openalex
+10.1109/icced46541.2019.9161105,The Identification of Negative Content in Websites by Using Machine Learning Approaches,2019,14,openalex
+10.1109/icaiit.2019.8834611,A Study of Text Classification for Indonesian News Article,2019,4,openalex
+10.1109/icaiit.2019.8834606,The Classification of the Movie Genre based on Synopsis of the Indonesian Film,2019,5,openalex
+10.11591/ijece.v9i1.pp.525-530,Word2Vec model for sentiment analysis of product reviews in indonesian language,2019,0,tidak-ditemukan
+10.1016/j.procs.2019.08.148,Detection traffic congestion based on twitter data using machine learning,2019,9,openalex
+10.18517/ijaseit.9.4.8123,Translated vs non-translated method for multilingual hate speech identification in Twitter,2019,22,openalex
+10.1109/isriti51436.2020.9315425,The Best Parameter Tuning on RNN Layers for Indonesian Text Classification,2020,19,openalex
+10.1109/icic50835.2020.9288588,A comparison of supervised text classification and resampling techniques for user feedback in bahasa Indonesia,2020,16,openalex
+10.1109/icic50835.2020.9288515,Indonesian tweets hate speech target classification using machine learning,2020,15,openalex
+10.1109/iceltics50595.2020.9315361,Deep Learning for Indonesia Standard Industrial Classification,2020,9,openalex
+10.1109/icitacee50144.2020.9239218,Sentiment Analysis of Indonesians Response to Influencer in Social Media,2020,17,openalex
+10.1109/icodsa50139.2020.9212962,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,2020,19,openalex
+10.1088/1742-6596/1566/1/012066,Text Classification on Islamic Jurisprudence using Machine Learning Techniques,2020,6,openalex
+10.1109/iaict50021.2020.9172020,Identifying fake news in indonesian via supervised binary text classification,2020,15,openalex
+10.5373/jardcs/v12sp6/sp20201018,A study using machine learning with Ngram model in harmonized system classification,2020,0,tidak-ditemukan
+10.1109/icitech50181.2021.9590110,Analyzing Public Opinion Based on Emotion Labeling Using Transformers,2021,24,openalex
+10.1109/isemantic52711.2021.9573213,Using Extra Weight in Machine Learning Algorithms for Clickbait Detection of Indonesia Online News Headlines,2021,18,openalex
+10.1109/icimtech53080.2021.9534945,Twitter-based text classification using svm for weather information system,2021,33,openalex
+10.12928/telkomnika.v19i4.20369,Enhancing text classification performance by preprocessing misspelled words in Indonesian language,2021,23,openalex
+10.29207/resti.v5i3.3137,Identifying Emotion on Indonesian Tweets using Convolutional Neural Networks,2021,16,openalex
+10.1109/kst51265.2021.9415760,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,2021,11,openalex
+10.1109/iwbis53353.2021.9631855,Extreme Multilabel Text Classification on Indonesian Tax Court Ruling using Single Channel CNN and IndoBERT Embedding,2021,15,openalex
+10.1016/j.procs.2021.01.059,Hoax Analyzer for Indonesian News Using Deep Learning Models,2021,31,openalex
+10.1109/isriti54043.2021.9702838,Text-Based Emotion Recognition in Indonesian Tweet using BERT,2021,23,openalex
+10.1109/icts52701.2021.9608496,Transfer Learning Approaches for Indonesian Biomedical Entity Recognition,2021,21,openalex
+10.1109/icacsis53237.2021.9631364,Investigating Text Shortening Strategy in BERT: Truncation vs Summarization,2021,15,openalex
+10.1016/j.procs.2021.05.094,Feature-Rich Classifiers for Recognizing Textual Entailment in Indonesian,2021,18,openalex
+10.5614/itbj.ict.res.appl.2021.14.3.2,Hate speech classification in Indonesian language tweets by using convolutional neural network,2021,27,openalex
+10.46338/ijetae0521_01,Classification of user comment using word2vec and deep learning,2021,17,openalex
+10.1145/3545839.3545858,Indonesian Finance News Sentiment from Hybrid Deep Learning and Support Vector Machine,2022,11,openalex
+10.11591/ijeecs.v25.i3.pp1672-1678,Analysis of named-entity effect on text classification of traffic accident data using machine learning,2022,21,openalex
+10.1109/isriti56927.2022.10053077,NLP Text Classification for COVID-19 Automatic Detection from Radiology Report in Indonesian Language,2022,17,openalex
+10.1109/icoiact55506.2022.9972206,Evaluation of Machine Learning Performance Based on BERT Data Representation with LSTM Model to Conduct Sentiment Analysis in Indonesian for Predicting Voices of Social Media Users in the 2024 Indonesia Presidential Election,2022,12,openalex
+10.1109/isitdi55734.2022.9944476,BERT and ULMFiT Ensemble for Personality Prediction from Indonesian Social Media Text,2022,29,openalex
+10.1109/ismode53584.2022.9743132,iQurNet: A Deep Convolutional Neural Network for Text Classification on the Indonesian Holy Quran Translation,2022,18,openalex
+10.1109/aidas56890.2022.9918717,Indonesian Sentiment Analysis Model from Social Media by Stacking BERT and BI-LSTM,2022,0,openalex-kosong
+10.1109/ibiomed56408.2022.9988223,NLP Analysis of COVID-19 Radiology Reports in Indonesian using IndoBERT,2022,8,openalex
+10.1109/icaicta56449.2022.9932951,Early Risks Depression Prediction of Indonesian Twitter Users Through Indonesian Text Using Transfer Learning and Linguistic Metadata Features Approaches,2022,14,openalex
+10.1109/icodsa55874.2022.9862850,Separating Hate Speech from Abusive Language on Indonesian Twitter,2022,17,openalex
+10.1109/apics56469.2022.9918702,A Comparison of Text Classification Methods: Towards Fake News Detection for Indonesian Websites,2022,0,openalex-kosong
+10.1109/icaicta56449.2022.9932922,Multi-Label Classification of Indonesian Financial Risk News using Transformer-based Multi-Task Learning,2022,19,openalex
+10.1051/e3sconf/202346502048,Implementation of Machine Learning for Text Classification Using the Naive Bayes Algorithm in Academic Information Systems at Sebelas Maret University Indonesia,2023,6,openalex
+10.1145/3626641.3626932,A Social Community Sensor for Natural Disaster Monitoring in Indonesia Using Hybrid 2D CNN LSTM,2023,23,openalex
+10.11591/ijece.v13i5.pp5641-5652,Multi-label text classification of Indonesian customer reviews using bidirectional encoder representations from transformers language model,2023,32,openalex
+10.18280/ria.370413,Enhancing Cyberbullying Detection on Indonesian Twitter: Leveraging FastText for Feature Expansion and Hybrid Approach Applying CNN and BiLSTM,2023,22,openalex
+10.26555/ijain.v9i2.1051,Multidisciplinary classification for Indonesian scientific articles abstract using pre-trained BERT model,2023,35,openalex
+10.1063/5.0125765,A deep learning approach for sentiment analysis of hate tweets,2023,16,openalex
+10.1063/5.0140431,Machine learning application for news classification in measuring Indonesian democracy index,2023,6,openalex
+10.29207/resti.v7i3.4830,Comparison of LSTM and IndoBERT Method in Identifying Hoax on Twitter,2023,20,openalex
+10.18280/isi.280302,Advancements in Semantic Expansion Techniques for Short Text Classification and Hate Speech Detection,2023,53,openalex
+10.11591/ijece.v13i3.pp2921-2930,Flagging clickbait in Indonesian online news websites using fine-tuned transformers,2023,34,openalex
+10.1063/5.0128686,Deep learning for Twitter sentiment analysis about the pros and cons of Covid-19 vaccines in Indonesia,2023,22,openalex
+10.26877/asset.v5i2.14891,Fast and Accurate Indonesian QnA Chatbot Using Bag-of-Words and Deep-Learning for Car Repair Shop Customer Service,2023,40,openalex
+10.1109/ic2ie60547.2023.10331034,Fine-Tuning Deep Learning Model for Detecting Indonesian Traffic Accident Tweet,2023,19,openalex
+10.1109/iceei59426.2023.10346866,Automatic Text Categorization to Standard Classification of Indonesian Business Fields (KBLI) 2020,2023,21,openalex
+10.1109/icitri59340.2023.10250061,IndoBERT Based Data Augmentation for Indonesian Text Classification,2023,20,openalex
+10.1109/icaiic57133.2023.10067106,Identification of Misogyny on Social Media in Indonesian Using Bidirectional Encoder Representations from Transformers (BERT),2023,12,openalex
+10.1109/icaicta59291.2023.10390469,IndoSBERT: Enhancing Indonesian Sentence Embeddings with Siamese Networks Fine-tuning,2023,7,openalex
+10.1109/i2ct57861.2023.10126157,Image Caption Validation for Public Complaints on Social Media,2023,10,openalex
+10.1109/airosip58759.2023.10873969,Deep Learning Model for Classifying Public Opinions on Energy Sector IHSG Stocks on the Twitter Social Media Platform,2023,20,openalex
+10.30630/joiv.7.3.1035,Indonesian Hate Speech Detection Using IndoBERTweet and BiLSTM on Twitter,2023,20,openalex
+10.1109/icaicta59291.2023.10390269,Simple Hack for Transformers Against Heavy Long-Text Classification on a Time- and Memory-Limited GPU Service,2023,33,openalex
+10.1109/ies59143.2023.10242418,"Stunting Program Classification in East Java, Indonesia from Internet News Using Location-Based and SVM",2023,7,openalex
+10.1109/icoris60118.2023.10352212,Multi-Label Age Classification of Indonesian Song Lyrics using Deep Learning,2023,17,openalex
+10.1109/icprs58416.2023.10179001,Machine Learning and Social Media Harvesting for Wildfire Prevention,2023,31,openalex
+10.1109/iccosite57641.2023.10127683,Density Based Spatial Clustering of Applications with Noise and Sentence Bert Embedding for Indonesian Utterance Clustering,2023,14,openalex
+10.14569/ijacsa.2023.01412108,Indonesian Twitter Emotion Recognition Model using Feature Engineering,2023,20,openalex
+10.1109/icimcis60089.2023.10348993,The One-vs-Rest Method for a Multilabel Patent Classification Machine Learning Approach using a Regression Model,2023,24,openalex
+10.30880/jscdm.2024.05.02.016,Optimizing Sentiment Analysis of Indonesian Texts: Enhancing Deep Learning Models with Genetic Algorithm-Based Feature Selection,2024,37,openalex
+10.47738/jads.v5i4.436,Sentiment Analysis of the Kampus Merdeka Program on Twitter Using Support Vector Machine and a Feature Extraction Comparison: TF-IDF vs. FastText,2024,19,openalex
+10.3390/bdcc8110153,IndoGovBERT: A Domain-Specific Language Model for Processing Indonesian Government SDG Documents,2024,66,openalex
+10.21512/commit.v18i2.10929,The Comparison of Deep Learning Models for Indonesian Political Hoax News Detection,2024,34,openalex
+10.30598/barekengvol18iss2pp1081-1094,OPTIMIZING LONG TEXT CLASSIFICATION PERFORMANCE THROUGH KEYWORD-BASED SENTENCE SELECTION: A CASE STUDY ON ONLINE NEWS CLASSIFICATION FOR INDONESIAN GDP GROWTH-RATE DETECTION,2024,18,openalex
+10.11591/ijece.v14i1.pp1071-1078,Indonesian multilabel classification using IndoBERT embedding and MBERT classification,2024,23,openalex
+10.26877/asset.v6i2.18228,Comparing Optimizer Strategies For Enhancing Emotion Classification In IndoBERT Models,2024,14,openalex
+10.11591/ijeecs.v33.i1.pp591-602,The hybrid of BERT and deep learning models for Indonesian sentiment analysis,2024,23,openalex
+10.1109/icsintesa62455.2024.10747816,Transfer Learning using IndoBERT with Long Short-Term Memory Classifier for Detection of Suicide Ideation Themed Indonesian Twitter Posts,2024,22,openalex
+10.1109/iaict62357.2024.10617479,Digital Traces in Tourism: Leveraging NLP to Evaluate Tourist Experiences Across Southeast Asian Destinations,2024,25,openalex
+10.1109/isemantic63362.2024.10762553,IndoBERT-based Indonesian Cyberbullying Detection with Multi-stage Labeling,2024,0,openalex-kosong
+10.1109/icimcis63449.2024.10957007,Hoax News Classification with Back Translation-EDA and SELU-Transformer,2024,27,openalex
+10.1109/incitest64888.2024.11121460,Comparison of Bidirectional-LSTM and GRU Models for Sentiment Analysis in Bahasa Indonesia,2024,14,openalex
+10.1109/icoict61617.2024.10698615,Detection of Hate-Speech Text on Indonesian Twitter Social Media Using IndoBERTweet-BiLSTM-CNN,2024,29,openalex
+10.1109/itis64716.2024.10845566,Optimizing IndoRoBERTa Model for Multi-Class Classification of Sentiment & Emotion on Indonesian Twitter,2024,23,openalex
+10.1109/icic64337.2024.10956794,Explicit Content Classification in Indonesian Song Lyrics Using the LSTM-CNN Method,2024,27,openalex
+10.12720/jait.15.10.1106-1116,Determining Intent: Sentiment Analysis Based on the Classification of Indonesian Tourist Destination Review Texts,2024,51,openalex
+10.1109/isriti64779.2024.10963486,Addressing Data Imbalance in Machine Learning Solutions for Sexual Violence Detection,2024,21,crossref
+10.62527/joiv.8.4.3092,The Use of Hyperparameter Tuning in Model Classification: A Scientific Work Area Identification,2024,0,openalex-kosong
+10.33168/jliss.2024.1017,Sentiment Analysis of M-Paspor App Reviews Using Multinomial Naive Bayes,2024,37,openalex
+10.33168/jsms.2024.0201,Applying Long Short-Term Memory Algorithm for Spam Detection on Ministry Websites,2024,21,openalex
+10.11591/ijict.v14i3.pp1015-1023,Multilingual hate speech detection using deep learning,2025,26,openalex
+10.18280/isi.301102,Indonesian Sports Text Classification Modeling Based on Few-Shot NER,2025,0,openalex-kosong
+10.24507/icicel.19.11.1255,PERSONALITY PREDICTION USING ENSEMBLE MBERT AND ROBERTA WITH INDOBERT EMBEDDINGS ON INDONESIA SOCIAL MEDIA DATASET,2025,0,tidak-ditemukan
+10.18280/isi.301001,Text Augmentation Approaches to Enhance Traditional Machine Learning Performance for SDGs Classification of Indonesian News Articles,2025,35,openalex
+10.21512/commit.v19i2.12015,Comparative Analysis of LSTM and Bi-LSTM for Classifying Indonesian New Translation Bible Texts Using Word2Vec Embedding,2025,29,openalex
+10.5269/bspm.78695,Detection of Bahasa Cyberbullying Speech Using Large-scale N-Gram Machine Learning Models with Increased Document-Terms Probability,2025,25,openalex
+10.48084/etasr.12977,ALBERTIR: A BERT-Based Pretraining for Indonesian Religious Texts Using Qur'an and Hadith Translations,2025,29,openalex
+10.11591/ijai.v14.i5.pp4226-4234,Multilabel classification sentiment analysis on Indonesian mobile app reviews,2025,36,openalex
+10.29207/resti.v9i5.6919,Comparing Data Preprocessing Strategy on T5 Architecture to Classify ICD-10 Diagnosis,2025,37,openalex
+10.15575/join.v10i2.1499,Comparative Analysis of IndoBERT and LSTM for Multi-Label Text Classification of Indonesian Motivation Letter,2025,18,openalex
+10.18280/mmep.120702,A Comparative Study of Traditional and Deep Learning Approaches for Multiclass Classification of Tourism News,2025,40,openalex
+10.18280/isi.300606,"Performance Evaluation of Text Embedding Models for Ambiguity Classification in Indonesian News Corpus: A Comparative Study of TF-IDF, Word2Vec, FastText BERT, and GPT",2025,55,openalex
+10.52919/translang.v24i01.1027,Analyzing Public Sentiment on Indonesia's Constitutional Court Post-2024 Election Ruling: Insights from Appraisal Theory and Data Mining,2025,21,openalex
+10.1145/3708657.3708769,Machine Learning vs. Transformer: Indonesia News Classification,2025,24,openalex
+10.35882/ijeeemi.v7i2.81,Machine Learning Implementation for Sentiment Analysis on X/Twitter: Case Study of Class Of Champions Event in Indonesia,2025,39,openalex
+10.18280/ijsse.150310,A Hybrid Semantic Enrichment Approach for Multi-Label Toxic Speech Detection,2025,46,openalex
+10.20473/jisebi.11.1.53-64,Optimizing Convolutional Neural Networks with Particle Swarm Optimization for Enhanced Hoax News Detection,2025,41,openalex
+10.1109/icocics68032.2025.11384051,Development of News Classification Model Using Bidirectional Encoder Representations from Transformers (Bert) with Interpretability Analysis Based on Explainable Artificial Intelligence (Xai),2025,19,openalex
+10.1109/icce-taiwan66881.2025.11207956,Classification of Indonesian Language News Documents Using RNN and Transformers,2025,5,openalex
+10.1109/icramet67419.2025.11350256,Classification of Court Judgements Using IndoLaw-BERT,2025,18,openalex
+10.1109/icts67612.2025.11369606,Text Classification for Indonesian Software Description using Data Augmentation and Transformer Model,2025,17,openalex
+10.62527/joiv.9.6.3576,Improved Cognitive Distortion Detection using IndoBERT and Important Words Approach for Bahasa Indonesia,2025,29,openalex
+10.1109/icaitech66481.2025.11387329,Detecting Online Gambling Promotional Comments on YouTube Using Indonesian BERT and Multilingual BERT,2025,15,openalex
+10.1109/icoiact67584.2025.11345061,Low-Rank Adaptation of BERT for Indonesian Cognitive Distortion Detection,2025,19,openalex
+10.1109/icatei67676.2025.11405019,Sentiment Classification of Gofood Reviews with IndoBert: A Case Study of Food Ordering Apps in Indonesia,2025,15,openalex
+10.1109/siml65326.2025.11080939,Sentiment Analysis of Indonesian News Texts Using IndoBERT and IndoRoBERTa,2025,18,openalex
+10.11591/eei.v14i1.8759,Enhancing detection of zero-day phishing email attacks in the Indonesian language using deep learning algorithms,2025,24,openalex
+10.1109/icoabcd67551.2025.11470891,Comparative Analysis of AI Models for Detecting Online Gambling Promotion From Trending Youtube Shorts' Comments in Indonesia,2025,14,openalex
+10.1109/ic3ina68387.2025.11325712,Transformer Based Hybridization Text Classifiers In Online Gambling Spam Identification Case Study,2025,23,openalex
+10.1109/icocseti63724.2025.11020554,Exploring Tourist Perceptions of Greater Bandung Tourism Destinations: An IndoBERT-based Big Data Analytics Study on Google Maps Reviews,2025,22,openalex
+10.1109/bts-i2c67944.2025.11399336,Analyzing Women's Leadership Values in Indonesian News Article Using IndoBERT,2025,19,openalex
+10.1109/isriti68345.2025.11393430,A Comparative Study of Transformer-Based Models for Aspect-Based Sentiment Analysis on Indonesian Hotel Reviews,2025,27,openalex
+10.1109/comnetsat68601.2025.11324949,Augmentation-Free Semi-Supervised Contrastive Learning for Multi-Label Classification of Indonesian Regulatory Texts,2025,26,openalex
+10.3390/engproc2025107066,Performance Analysis of IndoBERT for Detection of Online Gambling Promotion in YouTube Comments †,2025,52,openalex
+10.1109/comnetsat68601.2025.11324780,Performance Comparison of Machine Learning Algorithms for Indonesian Hate Speech Detection,2025,17,openalex
+10.1109/icoict66265.2025.11193100,Comparative Performance Analysis of Big Five Personality Prediction on X Platform Using BERT and XLNet Models,2025,18,openalex
+10.1109/elticom67568.2025.11335978,IndoBERT for Indonesia Crime News Classification,2025,12,openalex
+10.1109/icadeis65852.2025.10933150,Optimizing Learning Rates and Feature Expansion with FastText in Hybrid CNN-BiGRU for Indonesian Cyberbullying Detection on X,2025,20,openalex
+10.1109/icitcom66635.2025.11265032,Multi-label Classification of Scientific Articles Based on Sustainable Development Goals Using Pre-trained Large Language Model,2025,17,openalex
+10.1109/icoict66265.2025.11193061,Transformer-based Modeling Approach for Multidimensional Assessment of E-ServQual Sentiment: A Comparative Analysis of Indonesian E-commerce,2025,20,openalex
+10.1109/ic3ina68387.2025.11325504,Benchmarking The Pre-trained Transformers Model for Low-Resource Sulawesi Language Identification,2025,31,openalex
+10.1109/icoris67789.2025.11296126,Imbalanced Text Classification using Artificial Neural Networks,2025,26,openalex
+10.1109/icaifi66942.2025.11325924,"Classification Comparative Analysis of Transformer, LSTM, and RNN for Detecting Fake Reviews on Tokopedia E-Commerce",2025,13,openalex
+10.1109/icisit66233.2025.11402999,Text-Based Detection of Online Gambling Advertisements on Social Media Using AutoML and CNN,2025,21,openalex
+10.1109/icicos68590.2025.11329997,Classification of Generative AI Answers Versus Human Answers on Indonesian Texts Using the TF-IDF and Support Vector Machine Methods,2025,15,openalex
+10.1109/icisit66233.2025.11402878,Harnessing Machine Learning for Sentiment Analysis: A Comparative Study of Classification Models on Threads Apps User Reviews,2025,10,openalex
+10.1109/icaicta67604.2025.11335033,Exploring the Feasibility of Detecting Media Frame Indicators in Indonesian News Using Transformer-Based Language Models,2025,16,openalex
+10.1109/icodsa67155.2025.11156982,Indonesian X Tweets Classification for General Eating Disorders (EDs) by Utilizing Ensemble Learning,2025,22,openalex
+10.1109/cenim67940.2025.11325773,Integrated RoBERTa and Machine Learning for Sentiment and Hoax Detection in Indonesian News,2025,22,openalex
+10.1109/icts67612.2025.11369520,Text Based Lie Detection Using a Combination of BERT and CNN Models,2025,13,openalex
+10.1109/icicos68590.2025.11329728,Hybrid CNN-BiLSTM Architecture with FastText Embedding for Cyberbullying Classification in Indonesian Social Media,2025,15,openalex
+10.1109/comnetsat68601.2025.11324645,Enhancing Text Based Email Spam Detection Using Attention Based Long Short-Term Memory,2025,18,openalex
+10.1109/access.2025.3609713,SENADA: A Stacked Ensemble Learning for Native Advertisement Detection in Electronic News,2025,24,openalex
+10.1109/cenim67940.2025.11326366,Early Detection of Mental Disorders on X (Twitter) using Machine Learning,2025,22,openalex
+10.1109/icocseti63724.2025.11019044,Classification of Natural Disaster Messages in Social Media using 3D input with 2D/3D CNN BiLSTM,2025,16,openalex
+10.1109/itis67966.2025.11308903,A Weighted Soft Voting Approach for Classifying User Comments on Social Welfare Applications,2025,19,openalex
+10.47738/jads.v6i1.513,Classification of Political Party Conflicts and Their Mediation Using Modified Recurrent Convolutional Neural Network,2025,29,openalex
+10.26877/asset.v8i1.2637,Development and Evaluation of an IndoBERT-Based NLP Model for Automated Clickbait Detection,2026,29,openalex
+10.11591/ijai.v15.i5.pp4852-4861,Why simple neural networks outperform traditional classifiers in cyberbullying detection,2026,35,openalex
+10.11591/ijai.v15.i4.pp3376-3388,Detection of illegal drug activities in Indonesia via social media X,2026,29,openalex
+10.5391/ijfis.2026.26.1.35,Integrating triplet loss with Paraphrase-Tuned SBERT for Enhancing Semantic Meaning Representation in Indonesian Text,2026,31,openalex
+10.1063/5.0322537,Topic modeling and text classification of public comments towards BPJS kesehatan using BERTopic and IndoBERT,2026,8,openalex
+10.11591/ijaas.v15.i1.pp322-332,Hybrid deep learning approach for Indonesian hoax detection: a comparative evaluation with IndoBERT,2026,27,openalex
+10.1109/icimtech202671078.2026.11699052,Benchmarking Five Indonesian Transformer Encoders for Binary Cognitive Distortion Classification in Bahasa Indonesia Text,2026,28,openalex
+10.1109/icimtech202671078.2026.11699063,Comparing Classical and Transformer Models for Indonesian Matcha Cafe Review Sentiment,2026,39,openalex
+10.1016/j.procs.2026.07.070,Comparison of MBERT and IndoBERT performance in classifying court decision texts in Indonesia,2026,13,openalex
+10.1109/icitri71999.2026.11751266,Improving the Performance of Indonesian Cognitive Distortion Classification Using IndoBERT Embedding and Logistic Regression,2026,25,openalex
+10.1109/icosdia70683.2026.11690448,Depression Datasets: Does Language Matter? A Comparative Study of English BERT and IndoBERT on Translated Depression Datasets,2026,23,openalex
+10.1007/978-3-032-03740-4_16,Multi-label Classification of Depression and Anxiety in Indonesian Social Media: A Transformer Approach,2026,15,openalex
+10.1109/iccraids67816.2026.11519690,Hate Speech Detection on Social Media Using a Hybrid Indobert and Graph Convolutional Network Model,2026,18,openalex
+10.1109/isitia71267.2026.11642247,Evaluation of Transformer and Gradient Boosting Models for Indonesian Mental Health Text Classification,2026,18,openalex
+10.1109/isiber68248.2026.11470505,A Hybrid Machine Learning Model for Sentiment Analysis and Text Classification of QRIS User Reviews: A UTAUT 3-Based Dimensional Analysis,2026,17,openalex
+10.1109/icimtech202671078.2026.11699014,Understanding Indonesian Public Perception of Generative AI Through Semi-Supervised IndoBERT-Based Sentiment Analysis,2026,23,openalex
+10.1109/icimtech202671078.2026.11699022,Stacking Ensemble vs IndoBERT for Indonesian Cyberbullying Detection,2026,29,openalex
+10.48084/etasr.14489,Fuzzy-BERT Synergy: A Multilayer Framework for Emotion Narrative in Hybrid Text Classification Models,2026,25,openalex
+10.1109/icera72709.2026.11666761,Feature Analysis of Tokenizers in Multi-Category Text Classification,2026,13,openalex
+10.1109/icodsa71861.2026.11754824,Tweet Classification on Platform X Using IndoBERT as the Basis of an Autoresponder for Early Forest Fire Monitoring,2026,8,openalex
+10.1109/icera72709.2026.11666628,Generalization and Text Length Bias in Deep Learning for Indonesian Fake News Detection,2026,22,openalex
+10.1109/ictiia70925.2026.11717296,"TRIDENT: A Triple-task Framework for Entity Recognition, Promotional Intent Identification, and Online Gambling Content Classification in Indonesian Social Media Comments",2026,20,openalex
+10.14569/ijacsa.2026.0170837,Popularity Bias and Category Diversity in Review-Based Rating Prediction for E-Commerce: An Empirical Study on Indonesian Marketplace Data,2026,36,openalex
+10.1109/icadeis71120.2026.11644570,Enhancing Indonesian Sentiment Analysis via LLM Driven Sarcasm Detection and Ensemble Learning,2026,16,openalex
+10.1109/icitcom70739.2026.11714417,When Classical Models Compete with Deep Learning: A Semantic Label Transformation for Peer Feedback Classification,2026,45,openalex
+10.1109/kst67832.2026.11432333,Detecting GDP Movement and Growth Rates from Indonesian Economic News Using IndoRoBERTa with Neural Sentence Selection,2026,15,openalex
+10.1109/icadeis71120.2026.11644533,EmbeddingGemma Vs XLM-R Embedder for English-Indonesian Toxic Text Classification: Accuracy-Carbon-Latency Trade-Offs,2026,19,openalex
+10.1109/iccraids67816.2026.11519635,Out-of-Fold Stacking for Reliable Transformer Ensembles in Indonesian Depression/Anxiety Indicator Detection,2026,18,openalex
+10.1109/icoict71118.2026.11664807,The Effect of Hyperparameter Settings on BERT-Based Detection of Mental Health Support Needs on X (Twitter),2026,17,openalex
+10.7717/peerj-cs.4039,Enhancing multi-level prediction consistency in business activity classification through a hierarchical approach,2026,40,openalex
+10.1109/isitia71267.2026.11642272,Knowledge-Sharing Behavior Recognition in Social Media Text with Probability Calibration,2026,18,openalex
+10.32604/cmc.2026.084177,Automated Hate Speech Profiling via Lexicon-Enriched Ensemble Learning and Ego-Network Analysis,2026,42,openalex
+10.1007/978-3-032-29909-3_1,Graph Neural Networks for Misinformation Detection: Performance–Efficiency Trade-Offs,2026,27,openalex
+10.24003/emitter.v11i1.768,A Combination of Lexicon-based and Distributional Representations for Classification of Indonesian Vaccine Acceptance Rates,2023,24,openalex
+10.3233/sji-230038,Indonesian GDP movement detection using online news classification,2024,22,openalex

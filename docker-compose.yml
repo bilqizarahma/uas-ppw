@@ -1,0 +1,13 @@
+name: bibliometrik-bilqizah
+
+services:
+  bibliometrik:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "9014:5000"
+    environment:
+      - TZ=Asia/Jakarta
+      - NOMOR_MHS=5

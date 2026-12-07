@@ -1,0 +1,2534 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d2" for="node" attr.name="judul" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="tipe" attr.type="string"/>
+<graph edgedefault="undirected"><node id="W2101234009">
+  <data key="d0">referensi</data>
+  <data key="d1">Pedregosa 2012</data>
+  <data key="d2">Scikit-learn: Machine Learning in Python</data>
+</node>
+<node id="W2400574415">
+  <data key="d0">referensi</data>
+  <data key="d1">Cantador 2013</data>
+  <data key="d2">Relating personality types with user preferences in multiple entertainment domains</data>
+</node>
+<node id="W2423024114">
+  <data key="d0">referensi</data>
+  <data key="d1">Mairesse 2007</data>
+  <data key="d2">Using Linguistic Cues for the Automatic Recognition of Personality in Conversation and Text</data>
+</node>
+<node id="W1614298861">
+  <data key="d0">referensi</data>
+  <data key="d1">Mikolov 2013</data>
+  <data key="d2">Efficient Estimation of Word Representations in Vector Space</data>
+</node>
+<node id="W1832693441">
+  <data key="d0">referensi</data>
+  <data key="d1">Kim 2014</data>
+  <data key="d2">Convolutional Neural Networks for Sentence Classification</data>
+</node>
+<node id="W2250539671">
+  <data key="d0">referensi</data>
+  <data key="d1">Pennington 2014</data>
+  <data key="d2">Glove: Global Vectors for Word Representation</data>
+</node>
+<node id="W2962949934">
+  <data key="d0">referensi</data>
+  <data key="d1">Gu 2017</data>
+  <data key="d2">Recent advances in convolutional neural networks</data>
+</node>
+<node id="W2064675550">
+  <data key="d0">referensi</data>
+  <data key="d1">Hochreiter 1997</data>
+  <data key="d2">Long Short-Term Memory</data>
+</node>
+<node id="W2157331557">
+  <data key="d0">referensi</data>
+  <data key="d1">Cho 2014</data>
+  <data key="d2">Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation</data>
+</node>
+<node id="W2801887493">
+  <data key="d0">referensi</data>
+  <data key="d1">Alfina 2017</data>
+  <data key="d2">Hate speech detection in the Indonesian language: A dataset and preliminary study</data>
+</node>
+<node id="W2889171966">
+  <data key="d0">referensi</data>
+  <data key="d1">Ibrohim 2018</data>
+  <data key="d2">A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media</data>
+</node>
+<node id="W2936862019">
+  <data key="d0">referensi</data>
+  <data key="d1">Sazany 2018</data>
+  <data key="d2">Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary</data>
+</node>
+<node id="W2340954483">
+  <data key="d0">referensi</data>
+  <data key="d1">Nobata 2016</data>
+  <data key="d2">Abusive Language Detection in Online User Content</data>
+</node>
+<node id="W2973089652">
+  <data key="d0">referensi</data>
+  <data key="d1">Ibrohim 2019</data>
+  <data key="d2">Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter</data>
+</node>
+<node id="W2613977835">
+  <data key="d0">referensi</data>
+  <data key="d1">Badjatiya 2017</data>
+  <data key="d2">Deep Learning for Hate Speech Detection in Tweets</data>
+</node>
+<node id="W2800030089">
+  <data key="d0">referensi</data>
+  <data key="d1">Fauzi 2018</data>
+  <data key="d2">Ensemble Method for Indonesian Twitter Hate Speech Detection</data>
+</node>
+<node id="W2786021472">
+  <data key="d0">referensi</data>
+  <data key="d1">Andriansyah 2017</data>
+  <data key="d2">Cyberbullying comment classification on Indonesian Selebgram using support vector machine method</data>
+</node>
+<node id="W2798620412">
+  <data key="d0">referensi</data>
+  <data key="d1">Nurrahmi 2018</data>
+  <data key="d2">Indonesian Twitter Cyberbullying Detection using Text Classification and User Credibility</data>
+</node>
+<node id="W2148143831">
+  <data key="d0">referensi</data>
+  <data key="d1">Chawla 2002</data>
+  <data key="d2">SMOTE: Synthetic Minority Over-sampling Technique</data>
+</node>
+<node id="W2962993339">
+  <data key="d0">referensi</data>
+  <data key="d1">Malmasi 2017</data>
+  <data key="d2">Detecting Hate Speech in Social Media</data>
+</node>
+<node id="W2131744502">
+  <data key="d0">referensi</data>
+  <data key="d1">Le 2014</data>
+  <data key="d2">Distributed Representations of Sentences and Documents</data>
+</node>
+<node id="W2153579005">
+  <data key="d0">referensi</data>
+  <data key="d1">Mikolov 2013</data>
+  <data key="d2">Distributed Representations of Words and Phrases and their Compositionality</data>
+</node>
+<node id="W1924770834">
+  <data key="d0">referensi</data>
+  <data key="d1">Chung 2014</data>
+  <data key="d2">Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling</data>
+</node>
+<node id="W2330219538">
+  <data key="d0">referensi</data>
+  <data key="d1">Hossin 2015</data>
+  <data key="d2">A Review on Evaluation Metrics for Data Classification Evaluations</data>
+</node>
+<node id="W2053325547">
+  <data key="d0">referensi</data>
+  <data key="d1">Stanton 2009</data>
+  <data key="d2">The Rwandan Genocide: Why Early Warning Failed</data>
+</node>
+<node id="W2595653137">
+  <data key="d0">referensi</data>
+  <data key="d1">Davidson 2017</data>
+  <data key="d2">Automated Hate Speech Detection and the Problem of Offensive Language</data>
+</node>
+<node id="W2604821579">
+  <data key="d0">referensi</data>
+  <data key="d1">Vigna 2017</data>
+  <data key="d2">Hate Me, Hate Me Not: Hate Speech Detection on Facebook.</data>
+</node>
+<node id="W2473555522">
+  <data key="d0">referensi</data>
+  <data key="d1">Talat 2016</data>
+  <data key="d2">Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter</data>
+</node>
+<node id="W2131774270">
+  <data key="d0">referensi</data>
+  <data key="d1">Schuster 1997</data>
+  <data key="d2">Bidirectional recurrent neural networks</data>
+</node>
+<node id="W2095705004">
+  <data key="d0">referensi</data>
+  <data key="d1">Srivastava 2014</data>
+  <data key="d2">Dropout: a simple way to prevent neural networks from overfitting</data>
+</node>
+<node id="W2964121744">
+  <data key="d0">referensi</data>
+  <data key="d1">Kingma 2015</data>
+  <data key="d2">Adam: A Method for Stochastic Optimization</data>
+</node>
+<node id="W2937423263">
+  <data key="d0">referensi</data>
+  <data key="d1">Kowsari 2019</data>
+  <data key="d2">Text Classification Algorithms: A Survey</data>
+</node>
+<node id="W3005285695">
+  <data key="d0">referensi</data>
+  <data key="d1">Wiratama 2019</data>
+  <data key="d2">Sentiment Analysis of Application User Feedback in Bahasa Indonesia Using Multinomial Naive Bayes</data>
+</node>
+<node id="W3004556320">
+  <data key="d0">referensi</data>
+  <data key="d1">Ferdino 2019</data>
+  <data key="d2">Using Naïve Bayes Classifier for Application Feedback Classification and Management in Bahasa Indone</data>
+</node>
+<node id="W3092721880">
+  <data key="d0">referensi</data>
+  <data key="d1">Rusli 2020</data>
+  <data key="d2">A Comparison of Traditional Machine Learning Approaches for Supervised Feedback Classification in Ba</data>
+</node>
+<node id="W2916719435">
+  <data key="d0">referensi</data>
+  <data key="d1">Zampieri 2019</data>
+  <data key="d2">Predicting the Type and Target of Offensive Posts in Social Media</data>
+</node>
+<node id="W3000239963">
+  <data key="d0">referensi</data>
+  <data key="d1">Ibrohim 2019</data>
+  <data key="d2">Identification of hate speech and abusive language on indonesian Twitter using the Word2vec, part of</data>
+</node>
+<node id="W3028129654">
+  <data key="d0">referensi</data>
+  <data key="d1">Zuliarso 2020</data>
+  <data key="d2">Detecting Hoaxes in Indonesian News Using TF/TDM and K Nearest Neighbor</data>
+</node>
+<node id="W3199122706">
+  <data key="d0">referensi</data>
+  <data key="d1">Anwar 2021</data>
+  <data key="d2">Automatic Complaints Categorization Using Random Forest and Gradient Boosting</data>
+</node>
+<node id="W3116407756">
+  <data key="d0">referensi</data>
+  <data key="d1">Wilie 2020</data>
+  <data key="d2">IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding</data>
+</node>
+<node id="W2912633173">
+  <data key="d0">referensi</data>
+  <data key="d1">Patihullah 2019</data>
+  <data key="d2">Hate Speech Detection for Indonesia Tweets Using Word Embedding And Gated Recurrent Unit</data>
+</node>
+<node id="W2912916121">
+  <data key="d0">referensi</data>
+  <data key="d1">Sutejo 2018</data>
+  <data key="d2">Indonesia Hate Speech Detection Using Deep Learning</data>
+</node>
+<node id="W2963341956">
+  <data key="d0">referensi</data>
+  <data key="d1">Devlin 2019</data>
+  <data key="d2">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</data>
+</node>
+<node id="W3116295307">
+  <data key="d0">referensi</data>
+  <data key="d1">Koto 2020</data>
+  <data key="d2">IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP</data>
+</node>
+<node id="W2739996966">
+  <data key="d0">referensi</data>
+  <data key="d1">Liu 2017</data>
+  <data key="d2">Deep Learning for Extreme Multi-label Text Classification</data>
+</node>
+<node id="W2788784374">
+  <data key="d0">referensi</data>
+  <data key="d1">Grave 2018</data>
+  <data key="d2">Learning Word Vectors for 157 Languages</data>
+</node>
+<node id="W2626778328">
+  <data key="d0">referensi</data>
+  <data key="d1">Vaswani 2017</data>
+  <data key="d2">Attention Is All You Need</data>
+</node>
+<node id="W2914507741">
+  <data key="d0">referensi</data>
+  <data key="d1">Saputri 2018</data>
+  <data key="d2">Emotion Classification on Indonesian Twitter Dataset</data>
+</node>
+<node id="W2942470984">
+  <data key="d0">referensi</data>
+  <data key="d1">Gu 2019</data>
+  <data key="d2">A Model for Basic Emotions Using Observations of Behavior in Drosophila</data>
+</node>
+<node id="W3005929844">
+  <data key="d0">referensi</data>
+  <data key="d1">Song 2020</data>
+  <data key="d2">Utilizing BERT Intermediate Layers for Aspect Based Sentiment Analysis and Natural Language Inferenc</data>
+</node>
+<node id="W3011574394">
+  <data key="d0">referensi</data>
+  <data key="d1">Qiu 2020</data>
+  <data key="d2">Pre-trained models for natural language processing: A survey</data>
+</node>
+<node id="W3181578141">
+  <data key="d0">referensi</data>
+  <data key="d1">Nugroho 2021</data>
+  <data key="d2">BERT Fine-Tuning for Sentiment Analysis on Indonesian Mobile Apps Reviews</data>
+</node>
+<node id="W3181080360">
+  <data key="d0">referensi</data>
+  <data key="d1">Nugroho 2021</data>
+  <data key="d2">Large-Scale News Classification using BERT Language Model: Spark NLP Approach</data>
+</node>
+<node id="W2952638691">
+  <data key="d0">referensi</data>
+  <data key="d1">Pires 2019</data>
+  <data key="d2">How Multilingual is Multilingual BERT?</data>
+</node>
+<node id="W2983040767">
+  <data key="d0">referensi</data>
+  <data key="d1">Conneau 2020</data>
+  <data key="d2">Unsupervised Cross-lingual Representation Learning at Scale</data>
+</node>
+<node id="W3084756066">
+  <data key="d0">referensi</data>
+  <data key="d1">Putra 2020</data>
+  <data key="d2">Improving Indonesian Text Classification Using Multilingual Language Model</data>
+</node>
+<node id="W2897803242">
+  <data key="d0">referensi</data>
+  <data key="d1">Kurniawan 2018</data>
+  <data key="d2">Indosum: A New Benchmark Dataset for Indonesian Text Summarization</data>
+</node>
+<node id="W2978017171">
+  <data key="d0">referensi</data>
+  <data key="d1">Sanh 2019</data>
+  <data key="d2">DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter</data>
+</node>
+<node id="W2980708516">
+  <data key="d0">referensi</data>
+  <data key="d1">Sun 2019</data>
+  <data key="d2">How to Fine-Tune BERT for Text Classification?</data>
+</node>
+<node id="W2981613521">
+  <data key="d0">referensi</data>
+  <data key="d1">Pappagari 2019</data>
+  <data key="d2">Hierarchical Transformers for Long Document Classification</data>
+</node>
+<node id="W3006143072">
+  <data key="d0">referensi</data>
+  <data key="d1">Gumilang 2019</data>
+  <data key="d2">Systemic Risk Document Classification on Indonesian News Articles using Deep Learning and Active Lea</data>
+</node>
+<node id="W3103677861">
+  <data key="d0">referensi</data>
+  <data key="d1">Ding 2020</data>
+  <data key="d2">CogLTX: Applying BERT to Long Texts</data>
+</node>
+<node id="W3122361193">
+  <data key="d0">referensi</data>
+  <data key="d1">Wang 2021</data>
+  <data key="d2">Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classific</data>
+</node>
+<node id="W3135415245">
+  <data key="d0">referensi</data>
+  <data key="d1">Azhar 2020</data>
+  <data key="d2">Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis</data>
+</node>
+<node id="W3156596102">
+  <data key="d0">referensi</data>
+  <data key="d1">Nityasya 2020</data>
+  <data key="d2">Costs to Consider in Adopting NLP for Your Business</data>
+</node>
+<node id="W2741065173">
+  <data key="d0">referensi</data>
+  <data key="d1">Gambäck 2017</data>
+  <data key="d2">Using Convolutional Neural Networks to Classify Hate-Speech</data>
+</node>
+<node id="W2964236337">
+  <data key="d0">referensi</data>
+  <data key="d1">Zhang 2018</data>
+  <data key="d2">Deep learning for sentiment analysis: A survey</data>
+</node>
+<node id="W2979860911">
+  <data key="d0">referensi</data>
+  <data key="d1">Gao 2019</data>
+  <data key="d2">Target-Dependent Sentiment Classification With BERT</data>
+</node>
+<node id="W3126971858">
+  <data key="d0">referensi</data>
+  <data key="d1">Anki 2020</data>
+  <data key="d2">High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model</data>
+</node>
+<node id="W3200616687">
+  <data key="d0">referensi</data>
+  <data key="d1">Dommett 2021</data>
+  <data key="d2">Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Co</data>
+</node>
+<node id="W3201426476">
+  <data key="d0">referensi</data>
+  <data key="d1">Nandi 2021</data>
+  <data key="d2">Comparative Study of Sentiment Analysis Techniques</data>
+</node>
+<node id="W3209073925">
+  <data key="d0">referensi</data>
+  <data key="d1">Gowandi 2021</data>
+  <data key="d2">Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis</data>
+</node>
+<node id="W2339782372">
+  <data key="d0">referensi</data>
+  <data key="d1">Carley 2015</data>
+  <data key="d2">Crowd sourcing disaster management: The complex nature of Twitter usage in Padang Indonesia</data>
+</node>
+<node id="W2965373594">
+  <data key="d0">referensi</data>
+  <data key="d1">Liu 2019</data>
+  <data key="d2">RoBERTa: A Robustly Optimized BERT Pretraining Approach</data>
+</node>
+<node id="W2970049541">
+  <data key="d0">referensi</data>
+  <data key="d1">Lample 2019</data>
+  <data key="d2">Cross-lingual Language Model Pretraining</data>
+</node>
+<node id="W2981478815">
+  <data key="d0">referensi</data>
+  <data key="d1">Mozafari 2019</data>
+  <data key="d2">A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media</data>
+</node>
+<node id="W3092085049">
+  <data key="d0">referensi</data>
+  <data key="d1">Hendrawan 2020</data>
+  <data key="d2">Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media</data>
+</node>
+<node id="W3116890041">
+  <data key="d0">referensi</data>
+  <data key="d1">Kurniawan 2020</data>
+  <data key="d2">Indonesian Tweets Hate Speech Target Classification using Machine Learning</data>
+</node>
+<node id="W4200490163">
+  <data key="d0">referensi</data>
+  <data key="d1">Fimoza 2021</data>
+  <data key="d2">Sentiment Analysis for Movie Review in Bahasa Indonesia Using BERT</data>
+</node>
+<node id="W2975059944">
+  <data key="d0">referensi</data>
+  <data key="d1">Lan 2020</data>
+  <data key="d2">ALBERT: A Lite BERT for Self-supervised Learning of Language Representations</data>
+</node>
+<node id="W2900758626">
+  <data key="d0">referensi</data>
+  <data key="d1">Du 2019</data>
+  <data key="d2">ML-Net: multi-label classification of biomedical texts with deep neural networks</data>
+</node>
+<node id="W3214766273">
+  <data key="d0">referensi</data>
+  <data key="d1">Faisal 2021</data>
+  <data key="d2">Natural Disaster on Twitter: Role of Feature Extraction Method of Word2Vec and Lexicon Based for Det</data>
+</node>
+<node id="W4200377927">
+  <data key="d0">referensi</data>
+  <data key="d1">Firlia 2021</data>
+  <data key="d2">Analysis of New Features on the Performance of the Support Vector Machine Algorithm in Classificatio</data>
+</node>
+<node id="W4313288436">
+  <data key="d0">referensi</data>
+  <data key="d1">Faisal 2022</data>
+  <data key="d2">Using Social Media Data to Monitor Natural Disaster: A Multi Dimension Convolutional Neural Network </data>
+</node>
+<node id="W1999954155">
+  <data key="d0">referensi</data>
+  <data key="d1">Read 2011</data>
+  <data key="d2">Classifier chains for multi-label classification</data>
+</node>
+<node id="W2114315281">
+  <data key="d0">referensi</data>
+  <data key="d1">Zhang 2013</data>
+  <data key="d2">A Review on Multi-Label Learning Algorithms</data>
+</node>
+<node id="W3199243620">
+  <data key="d0">referensi</data>
+  <data key="d1">Koto 2021</data>
+  <data key="d2">IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Voca</data>
+</node>
+<node id="W2295598076">
+  <data key="d0">referensi</data>
+  <data key="d1">Chen 2016</data>
+  <data key="d2">XGBoost: A Scalable Tree Boosting System</data>
+</node>
+<node id="W4284693641">
+  <data key="d0">referensi</data>
+  <data key="d1">Simanjuntak 2022</data>
+  <data key="d2">We Know You Are Living in Bali: Location Prediction of Twitter Users Using BERT Language Model</data>
+</node>
+<node id="W4200142573">
+  <data key="d0">referensi</data>
+  <data key="d1">Khasanah 2021</data>
+  <data key="d2">Extreme Multilabel Text Classification on Indonesian Tax Court Ruling using Single Channel CNN and I</data>
+</node>
+<node id="W3076947077">
+  <data key="d0">referensi</data>
+  <data key="d1">Cai 2020</data>
+  <data key="d2">A Hybrid BERT Model That Incorporates Label Semantics via Adjustive Attention for Multi-Label Text C</data>
+</node>
+<node id="W4210810455">
+  <data key="d0">referensi</data>
+  <data key="d1">Ilma 2021</data>
+  <data key="d2">Twitter’s Hate Speech Multi-label Classification Using Bidirectional Long Short-term Memory (BiLSTM)</data>
+</node>
+<node id="W2593297688">
+  <data key="d0">referensi</data>
+  <data key="d1">Setiawan 2016</data>
+  <data key="d2">Feature expansion using word embedding for tweet topic classification</data>
+</node>
+<node id="W3127365535">
+  <data key="d0">referensi</data>
+  <data key="d1">Wang 2020</data>
+  <data key="d2">Sentiment Analysis using Word2vec-CNN-BiLSTM Classification</data>
+</node>
+<node id="W2896457183">
+  <data key="d0">referensi</data>
+  <data key="d1">Devlin 2018</data>
+  <data key="d2">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</data>
+</node>
+<node id="W3191403755">
+  <data key="d0">referensi</data>
+  <data key="d1">Suadaa 2021</data>
+  <data key="d2">Transfer Learning of Pre-trained Transformers for Covid-19 Hoax Detection in Indonesian Language</data>
+</node>
+<node id="W4289521569">
+  <data key="d0">referensi</data>
+  <data key="d1">Hidayat 2022</data>
+  <data key="d2">General Depression Detection Analysis Using IndoBERT Method</data>
+</node>
+<node id="W4313904490">
+  <data key="d0">referensi</data>
+  <data key="d1">Rohmah 2022</data>
+  <data key="d2">Personality Detection on Twitter Social Media Using IndoBERT Method</data>
+</node>
+<node id="W3119962516">
+  <data key="d0">referensi</data>
+  <data key="d1">Nasir 2021</data>
+  <data key="d2">Fake news detection: A hybrid CNN-RNN based deep learning approach</data>
+</node>
+<node id="W3131684216">
+  <data key="d0">referensi</data>
+  <data key="d1">Nayoga 2021</data>
+  <data key="d2">Hoax Analyzer for Indonesian News Using Deep Learning Models</data>
+</node>
+<node id="W2561446306">
+  <data key="d0">referensi</data>
+  <data key="d1">Rahmawati 2016</data>
+  <data key="d2">Word2vec semantic representation in multilabel classification for Indonesian news article</data>
+</node>
+<node id="W2912711185">
+  <data key="d0">referensi</data>
+  <data key="d1">Azad 2019</data>
+  <data key="d2">A new approach for query expansion using Wikipedia and WordNet</data>
+</node>
+<node id="W2971420350">
+  <data key="d0">referensi</data>
+  <data key="d1">Maryamah 2019</data>
+  <data key="d2">Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents</data>
+</node>
+<node id="W3092141763">
+  <data key="d0">referensi</data>
+  <data key="d1">Hana 2020</data>
+  <data key="d2">Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines</data>
+</node>
+<node id="W3095278059">
+  <data key="d0">referensi</data>
+  <data key="d1">Naseem 2020</data>
+  <data key="d2">A survey of pre-processing techniques to improve short-text quality: a case study on hate speech det</data>
+</node>
+<node id="W4236329806">
+  <data key="d0">referensi</data>
+  <data key="d1">Voorhees 1994</data>
+  <data key="d2">Query Expansion using Lexical-Semantic Relations</data>
+</node>
+<node id="W7160319835">
+  <data key="d0">referensi</data>
+  <data key="d1">Jahan 2022</data>
+  <data key="d2">Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Dete</data>
+</node>
+<node id="W2979826702">
+  <data key="d0">referensi</data>
+  <data key="d1">Wolf 2020</data>
+  <data key="d2">Transformers: State-of-the-Art Natural Language Processing</data>
+</node>
+<node id="W2949535404">
+  <data key="d0">referensi</data>
+  <data key="d1">Molyneux 2019</data>
+  <data key="d2">Aggregation, Clickbait and Their Effect on Perceptions of Journalistic Credibility and Quality</data>
+</node>
+<node id="W6963070471">
+  <data key="d0">referensi</data>
+  <data key="d1">W6963070471</data>
+  <data key="d2"></data>
+</node>
+<node id="W3081681503">
+  <data key="d0">referensi</data>
+  <data key="d1">William 2020</data>
+  <data key="d2">CLICK-ID: A novel dataset for Indonesian clickbait headlines</data>
+</node>
+<node id="W3048957408">
+  <data key="d0">referensi</data>
+  <data key="d1">Grandini 2020</data>
+  <data key="d2">Metrics for Multi-Class Classification: an Overview</data>
+</node>
+<node id="W4294326309">
+  <data key="d0">referensi</data>
+  <data key="d1">Saadah 2022</data>
+  <data key="d2">Implementation of BERT, IndoBERT, and CNN-LSTM in Classifying Public Opinion about COVID-19 Vaccine </data>
+</node>
+<node id="W4385399330">
+  <data key="d0">referensi</data>
+  <data key="d1">Jayadianti 2022</data>
+  <data key="d2">Sentiment analysis of Indonesian reviews using fine-tuning IndoBERT and R-CNN</data>
+</node>
+<node id="W4379260965">
+  <data key="d0">referensi</data>
+  <data key="d1">Sinapoy 2023</data>
+  <data key="d2">Comparison of LSTM and IndoBERT Method in Identifying Hoax on Twitter</data>
+</node>
+<node id="W3163723685">
+  <data key="d0">referensi</data>
+  <data key="d1">Marpaung 2021</data>
+  <data key="d2">Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit</data>
+</node>
+<node id="W3030030185">
+  <data key="d0">referensi</data>
+  <data key="d1">Garrido‐Merchán 2023</data>
+  <data key="d2">Comparing BERT Against Traditional Machine Learning Models in Text Classification</data>
+</node>
+<node id="W2970641574">
+  <data key="d0">referensi</data>
+  <data key="d1">Reimers 2019</data>
+  <data key="d2">Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks</data>
+</node>
+<node id="W4309314502">
+  <data key="d0">referensi</data>
+  <data key="d1">Hutama 2022</data>
+  <data key="d2">Indonesian Hoax News Classification with Multilingual Transformer Model and BERTopic</data>
+</node>
+<node id="W7217621103">
+  <data key="d0">referensi</data>
+  <data key="d1">Juarto 2023</data>
+  <data key="d2">Indonesian News Classification Using IndoBert</data>
+</node>
+<node id="W2908510526">
+  <data key="d0">referensi</data>
+  <data key="d1">Loshchilov 2017</data>
+  <data key="d2">Decoupled Weight Decay Regularization</data>
+</node>
+<node id="W2949676527">
+  <data key="d0">referensi</data>
+  <data key="d1">Akiba 2019</data>
+  <data key="d2">Optuna: A Next-generation Hyperparameter Optimization Framework</data>
+</node>
+<node id="W3208781936">
+  <data key="d0">referensi</data>
+  <data key="d1">Fawaid 2021</data>
+  <data key="d2">Indonesia’s Fake News Detection using Transformer Network</data>
+</node>
+<node id="W4285060468">
+  <data key="d0">referensi</data>
+  <data key="d1">Aji 2022</data>
+  <data key="d2">One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia</data>
+</node>
+<node id="W4386566878">
+  <data key="d0">referensi</data>
+  <data key="d1">Winata 2023</data>
+  <data key="d2">NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages</data>
+</node>
+<node id="W3080359515">
+  <data key="d0">referensi</data>
+  <data key="d1">Jang 2020</data>
+  <data key="d2">Bi-LSTM Model to Increase Accuracy in Text Classification: Combining Word2vec CNN and Attention Mech</data>
+</node>
+<node id="W3169509819">
+  <data key="d0">referensi</data>
+  <data key="d1">Lavanya 2021</data>
+  <data key="d2">Deep Learning Techniques on Text Classification Using Natural Language Processing (NLP) In Social He</data>
+</node>
+<node id="W3153266325">
+  <data key="d0">referensi</data>
+  <data key="d1">Cahyawijaya 2021</data>
+  <data key="d2">IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation</data>
+</node>
+<node id="W3166550823">
+  <data key="d0">referensi</data>
+  <data key="d1">Zhao 2021</data>
+  <data key="d2">A Comparative Study of Using Pre-trained Language Models for Toxic Comment Classification</data>
+</node>
+<node id="W4226418765">
+  <data key="d0">referensi</data>
+  <data key="d1">Li 2022</data>
+  <data key="d2">A Survey on Text Classification: From Traditional to Deep Learning</data>
+</node>
+<node id="W4312345396">
+  <data key="d0">referensi</data>
+  <data key="d1">Rahmawati 2022</data>
+  <data key="d2">Hoax News Detection Analysis using IndoBERT Deep Learning Methodology</data>
+</node>
+<node id="W4210333430">
+  <data key="d0">referensi</data>
+  <data key="d1">Matsui 2022</data>
+  <data key="d2">A natural language processing model for supporting sustainable development goals: translating semant</data>
+</node>
+<node id="W4285190530">
+  <data key="d0">referensi</data>
+  <data key="d1">Loureiro 2022</data>
+  <data key="d2">TimeLMs: Diachronic Language Models from Twitter</data>
+</node>
+<node id="W4312729100">
+  <data key="d0">referensi</data>
+  <data key="d1">Morales-Hernández 2022</data>
+  <data key="d2">A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable</data>
+</node>
+<node id="W1826790618">
+  <data key="d0">referensi</data>
+  <data key="d1">Aggarwal 2012</data>
+  <data key="d2">A Survey of Text Classification Algorithms</data>
+</node>
+<node id="W2746265461">
+  <data key="d0">referensi</data>
+  <data key="d1">Brajawidagda 2017</data>
+  <data key="d2">Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta te</data>
+</node>
+<node id="W2794515747">
+  <data key="d0">referensi</data>
+  <data key="d1">Shahi 2018</data>
+  <data key="d2">Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks</data>
+</node>
+<node id="W2953901787">
+  <data key="d0">referensi</data>
+  <data key="d1">Suleymanov 2018</data>
+  <data key="d2">Empirical Study of Online News Classification Using Machine Learning Approaches</data>
+</node>
+<node id="W3102651160">
+  <data key="d0">referensi</data>
+  <data key="d1">Duarte 2020</data>
+  <data key="d2">Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market</data>
+</node>
+<node id="W3186833834">
+  <data key="d0">referensi</data>
+  <data key="d1">Fiok 2021</data>
+  <data key="d2">Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Fe</data>
+</node>
+<node id="W3208602520">
+  <data key="d0">referensi</data>
+  <data key="d1">Vijayarani 2016</data>
+  <data key="d2">Text Mining: open Source Tokenization Tools – An Analysis</data>
+</node>
+<node id="W4293768517">
+  <data key="d0">referensi</data>
+  <data key="d1">Khairani 2022</data>
+  <data key="d2">Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest</data>
+</node>
+<node id="W4220866756">
+  <data key="d0">referensi</data>
+  <data key="d1">Khan 2022</data>
+  <data key="d2">Multi-class sentiment analysis of urdu text using multilingual BERT</data>
+</node>
+<node id="W4313892669">
+  <data key="d0">referensi</data>
+  <data key="d1">Nabiilah 2023</data>
+  <data key="d2">BERT base model for toxic comment analysis on Indonesian social media</data>
+</node>
+<node id="W4210827551">
+  <data key="d0">referensi</data>
+  <data key="d1">Wankhade 2022</data>
+  <data key="d2">A survey on sentiment analysis methods, applications, and challenges</data>
+</node>
+<node id="W4211111755">
+  <data key="d0">referensi</data>
+  <data key="d1">Nugroho 2021</data>
+  <data key="d2">Text-Based Emotion Recognition in Indonesian Tweet using BERT</data>
+</node>
+<node id="W4308083506">
+  <data key="d0">referensi</data>
+  <data key="d1">Alamsyah 2022</data>
+  <data key="d2">Mining Digital Traces to Uncover Global Perception of Bali’s Topmost Destinations</data>
+</node>
+<node id="W4393471421">
+  <data key="d0">referensi</data>
+  <data key="d1">Ramadhani 2024</data>
+  <data key="d2">Exploring Tourists’ Behavioral Patterns in Bali’s Top-Rated Destinations: Perception and Mobility</data>
+</node>
+<node id="W4311313856">
+  <data key="d0">referensi</data>
+  <data key="d1">Fernandez 2022</data>
+  <data key="d2">Improving IndoBERT for Sentiment Analysis on Indonesian Stock Trader Slang Language</data>
+</node>
+<node id="W4319585978">
+  <data key="d0">referensi</data>
+  <data key="d1">Sebastián 2022</data>
+  <data key="d2">BERT for Natural Language Processing in Bahasa Indonesia</data>
+</node>
+<node id="W4390362885">
+  <data key="d0">referensi</data>
+  <data key="d1">2024</data>
+  <data key="d2">Combination of BERT and Hybrid CNN-LSTM Models for Indonesia Dengue Tweets Classification</data>
+</node>
+<node id="W4388043491">
+  <data key="d0">referensi</data>
+  <data key="d1">Aftab 2023</data>
+  <data key="d2">A Comprehensive Survey on Sentiment Analysis Techniques</data>
+</node>
+<node id="W4388679732">
+  <data key="d0">referensi</data>
+  <data key="d1">Nabiilah 2024</data>
+  <data key="d2">Indonesian multilabel classification using IndoBERT embedding and MBERT classification</data>
+</node>
+<node id="W2948729947">
+  <data key="d0">referensi</data>
+  <data key="d1">Chalkidis 2019</data>
+  <data key="d2">Large-Scale Multi-Label Text Classification on EU Legislation</data>
+</node>
+<node id="W3156333129">
+  <data key="d0">referensi</data>
+  <data key="d1">Minaee 2021</data>
+  <data key="d2">Deep Learning--based Text Classification: A Comprehensive Review</data>
+</node>
+<node id="W4381737009">
+  <data key="d0">referensi</data>
+  <data key="d1">Nissa 2023</data>
+  <data key="d2">Multi-label text classification of Indonesian customer reviews using bidirectional encoder represent</data>
+</node>
+<node id="W4385694417">
+  <data key="d0">referensi</data>
+  <data key="d1">Sagama 2023</data>
+  <data key="d2">Multi-Label Classification of Indonesian Online Toxicity using BERT and RoBERTa</data>
+</node>
+<node id="W2901229000">
+  <data key="d0">referensi</data>
+  <data key="d1">Setiani 2018</data>
+  <data key="d2">Text Classification Services Using Naïve Bayes for Bahasa Indonesia</data>
+</node>
+<node id="W2903781803">
+  <data key="d0">referensi</data>
+  <data key="d1">Gürcan 2018</data>
+  <data key="d2">Multi-Class Classification of Turkish Texts with Machine Learning Algorithms</data>
+</node>
+<node id="W4293222872">
+  <data key="d0">referensi</data>
+  <data key="d1">Yu 2022</data>
+  <data key="d2">Policy Text Classification Algorithm Based on Bert</data>
+</node>
+<node id="W3084926372">
+  <data key="d0">referensi</data>
+  <data key="d1">Amalia 2020</data>
+  <data key="d2">An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification</data>
+</node>
+<node id="W3114754296">
+  <data key="d0">referensi</data>
+  <data key="d1">Dhammajoti 2020</data>
+  <data key="d2">A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa</data>
+</node>
+<node id="W4224287392">
+  <data key="d0">referensi</data>
+  <data key="d1">Miri 2022</data>
+  <data key="d2">Evaluation multi label feature selection for text classification using weighted borda count approach</data>
+</node>
+<node id="W4319778312">
+  <data key="d0">referensi</data>
+  <data key="d1">Jin 2022</data>
+  <data key="d2">Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Cla</data>
+</node>
+<node id="W4402830475">
+  <data key="d0">referensi</data>
+  <data key="d1">Çekіk 2024</data>
+  <data key="d2">A New Filter Feature Selection Method for Text Classification</data>
+</node>
+<node id="W4404367176">
+  <data key="d0">referensi</data>
+  <data key="d1">Wu 2024</data>
+  <data key="d2">A survey of text classification based on pre-trained language model</data>
+</node>
+<node id="W4362558246">
+  <data key="d0">referensi</data>
+  <data key="d1">Tan 2023</data>
+  <data key="d2">A Survey of Sentiment Analysis: Approaches, Datasets, and Future Research</data>
+</node>
+<node id="W4405062702">
+  <data key="d0">referensi</data>
+  <data key="d1">Afuan 2024</data>
+  <data key="d2">Sentiment Analysis of the Kampus Merdeka Program on Twitter Using Support Vector Machine and a Featu</data>
+</node>
+<node id="W4385336434">
+  <data key="d0">referensi</data>
+  <data key="d1">Ibrohim 2023</data>
+  <data key="d2">Hate speech and abusive language detection in Indonesian social media: Progress and challenges</data>
+</node>
+<node id="W4387021727">
+  <data key="d0">referensi</data>
+  <data key="d1">Anjum 2023</data>
+  <data key="d2">Hate speech, toxicity detection in online social media: a recent survey of state of the art and oppo</data>
+</node>
+<node id="W4281722298">
+  <data key="d0">referensi</data>
+  <data key="d1">Nuranti 2022</data>
+  <data key="d2">Predicting the Category and the Length of Punishment in Indonesian Courts Based on Previous Court De</data>
+</node>
+<node id="W3216007108">
+  <data key="d0">referensi</data>
+  <data key="d1">Anderies 2021</data>
+  <data key="d2">Finetunning IndoBERT to Understand Indonesian Stock Trader Slang Language</data>
+</node>
+<node id="W2761229109">
+  <data key="d0">referensi</data>
+  <data key="d1">Wongso 2017</data>
+  <data key="d2">News Article Text Classification in Indonesian Language</data>
+</node>
+<node id="W2974176770">
+  <data key="d0">referensi</data>
+  <data key="d1">Shickel 2020</data>
+  <data key="d2">Automatic Detection and Classification of Cognitive Distortions in Mental Health Text</data>
+</node>
+<node id="W3208310805">
+  <data key="d0">referensi</data>
+  <data key="d1">Mostafa 2021</data>
+  <data key="d2">Automatic Detection and Classification of Cognitive Distortions in Journaling Text</data>
+</node>
+<node id="W4391698562">
+  <data key="d0">referensi</data>
+  <data key="d1">Suputra 2023</data>
+  <data key="d2">Detection and Classification of Cognitive Distortions: A Literature Review</data>
+</node>
+<node id="W4411711412">
+  <data key="d0">referensi</data>
+  <data key="d1">Sastra 2025</data>
+  <data key="d2">Dataset on cognitive distortions for text classification in Indonesian language</data>
+</node>
+<node id="W3127096501">
+  <data key="d0">referensi</data>
+  <data key="d1">Bathina 2021</data>
+  <data key="d2">Individuals with depression express more distorted thinking on social media</data>
+</node>
+<node id="W3166011273">
+  <data key="d0">referensi</data>
+  <data key="d1">Shreevastava 2021</data>
+  <data key="d2">Detecting Cognitive Distortions from Patient-Therapist Interactions</data>
+</node>
+<node id="W4297255516">
+  <data key="d0">referensi</data>
+  <data key="d1">Tauscher 2022</data>
+  <data key="d2">Automated Detection of Cognitive Distortions in Text Exchanges Between Clinicians and People With Se</data>
+</node>
+<node id="W4403164372">
+  <data key="d0">referensi</data>
+  <data key="d1">Praha 2024</data>
+  <data key="d2">Indonesian Fake News Classification Using Transfer Learning in CNN and LSTM</data>
+</node>
+<node id="W4384821139">
+  <data key="d0">referensi</data>
+  <data key="d1">Boulieris 2023</data>
+  <data key="d2">Fraud detection with natural language processing</data>
+</node>
+<node id="W4394858072">
+  <data key="d0">referensi</data>
+  <data key="d1">Xiao 2024</data>
+  <data key="d2">Spam detection for Youtube video comments using machine learning approaches</data>
+</node>
+<node id="W4405945128">
+  <data key="d0">referensi</data>
+  <data key="d1">Jazuli 2024</data>
+  <data key="d2">Optimizing Aspect-Based Sentiment Analysis Using BERT for Comprehensive Analysis of Indonesian Stude</data>
+</node>
+<node id="W4416679201">
+  <data key="d0">referensi</data>
+  <data key="d1">Singgalen 2025</data>
+  <data key="d2">Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data</data>
+</node>
+<node id="W4386394268">
+  <data key="d0">referensi</data>
+  <data key="d1">Imaduddin 2023</data>
+  <data key="d2">Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach</data>
+</node>
+<node id="W4401454022">
+  <data key="d0">referensi</data>
+  <data key="d1">Yulianti 2024</data>
+  <data key="d2">Named entity recognition on Indonesian legal documents: a dataset and study using transformer-based </data>
+</node>
+<node id="W4402319805">
+  <data key="d0">referensi</data>
+  <data key="d1">Perdana 2024</data>
+  <data key="d2">Detecting Online Gambling Promotions on Indonesian Twitter Using Text Mining Algorithm</data>
+</node>
+<node id="W4412735803">
+  <data key="d0">referensi</data>
+  <data key="d1">Manullang 2025</data>
+  <data key="d2">Comparative Analysis of CNN, Transformers, and Traditional ML for Classifying Online Gambling Spam C</data>
+</node>
+<node id="W4388767667">
+  <data key="d0">referensi</data>
+  <data key="d1">Jazuli 2023</data>
+  <data key="d2">Aspect-based sentiment analysis on student reviews using the Indo-Bert base model</data>
+</node>
+<node id="W3099570996">
+  <data key="d0">referensi</data>
+  <data key="d1">Sohn 2020</data>
+  <data key="d2">FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence</data>
+</node>
+<node id="W4403212107">
+  <data key="d0">referensi</data>
+  <data key="d1">Samosir 2024</data>
+  <data key="d2">Sentiment Analysis of TikTok Comments on Indonesian Presidential Elections Using IndoBERT</data>
+</node>
+<node id="W3211686893">
+  <data key="d0">referensi</data>
+  <data key="d1">He 2023</data>
+  <data key="d2">DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding S</data>
+</node>
+<node id="W2996035354">
+  <data key="d0">referensi</data>
+  <data key="d1">Clark 2020</data>
+  <data key="d2">ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators</data>
+</node>
+<node id="W4386566925">
+  <data key="d0">referensi</data>
+  <data key="d1">Henning 2023</data>
+  <data key="d2">A Survey of Methods for Addressing Class Imbalance in Deep-Learning Based Natural Language Processin</data>
+</node>
+<node id="W4220916703">
+  <data key="d0">referensi</data>
+  <data key="d1">Kour 2022</data>
+  <data key="d2">An hybrid deep learning approach for depression prediction from user tweets using feature-rich CNN a</data>
+</node>
+<node id="W4408650634">
+  <data key="d0">referensi</data>
+  <data key="d1">Shaw 2025</data>
+  <data key="d2">Exploring emotion classification of indonesian tweets using large scale transfer learning via IndoBE</data>
+</node>
+<node id="W3013908145">
+  <data key="d0">referensi</data>
+  <data key="d1">Chancellor 2020</data>
+  <data key="d2">Methods in predictive techniques for mental health status on social media: a critical review</data>
+</node>
+<node id="W3103791312">
+  <data key="d0">referensi</data>
+  <data key="d1">Harrigian 2021</data>
+  <data key="d2">On the State of Social Media Data for Mental Health Research</data>
+</node>
+<node id="W4378651623">
+  <data key="d0">referensi</data>
+  <data key="d1">Lin 2023</data>
+  <data key="d2">Sentiment analysis of Indonesian datasets based on a hybrid deep-learning strategy</data>
+</node>
+<node id="W2927148761">
+  <data key="d0">referensi</data>
+  <data key="d1">Tadesse 2019</data>
+  <data key="d2">Detection of Depression-Related Posts in Reddit Social Media Forum</data>
+</node>
+<node id="W4399907508">
+  <data key="d0">referensi</data>
+  <data key="d1">Mozafari 2024</data>
+  <data key="d2">Offensive language detection in low resource languages: A use case of Persian language</data>
+</node>
+<edge source="W2101234009" target="W2400574415">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2101234009" target="W2423024114">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1614298861" target="W1832693441">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1614298861" target="W2250539671">
+  <data key="d3">3</data>
+</edge>
+<edge source="W1614298861" target="W2973089652">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1614298861" target="W3116407756">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2250539671">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2131744502">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2153579005">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2963341956">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W3116295307">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2801887493">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2973089652">
+  <data key="d3">3</data>
+</edge>
+<edge source="W1832693441" target="W2561446306">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2896457183">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2912711185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W2971420350">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W3092141763">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W3095278059">
+  <data key="d3">3</data>
+</edge>
+<edge source="W1832693441" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W3092085049">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1832693441" target="W4385336434">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2250539671" target="W2962949934">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W2157331557">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2064675550" target="W2801887493">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W2889171966">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W2936862019">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W2148143831">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W2131774270">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W2339782372">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2064675550" target="W2626778328">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2064675550" target="W3116407756">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2340954483">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2613977835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2800030089">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2889171966">
+  <data key="d3">6</data>
+</edge>
+<edge source="W2801887493" target="W2936862019">
+  <data key="d3">5</data>
+</edge>
+<edge source="W2801887493" target="W2973089652">
+  <data key="d3">10</data>
+</edge>
+<edge source="W2801887493" target="W2148143831">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2962993339">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2330219538">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2053325547">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2473555522">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2595653137">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2801887493" target="W2604821579">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2801887493" target="W2916719435">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W3000239963">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2912633173">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2912916121">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2741065173">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W2981478815">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W3092085049">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W3199243620">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2801887493" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2889171966" target="W2613977835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2889171966" target="W2800030089">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2889171966" target="W2936862019">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2889171966" target="W2973089652">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2889171966" target="W2330219538">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2889171966" target="W2595653137">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2936862019" target="W2613977835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2936862019" target="W2973089652">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2936862019" target="W2330219538">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2936862019" target="W2473555522">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2340954483" target="W2973089652">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2962993339">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2916719435">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W3000239963">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2912916121">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2595653137">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2604821579">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2981478815">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W3092085049">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2973089652" target="W3116890041">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W4200490163">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2561446306">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2896457183">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2912711185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W2971420350">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W3092141763">
+  <data key="d3">4</data>
+</edge>
+<edge source="W2973089652" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W3163723685">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2973089652" target="W3199243620">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2973089652" target="W4399907508">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2786021472" target="W2798620412">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2153579005" target="W1924770834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2053325547" target="W2595653137">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2053325547" target="W2604821579">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2595653137" target="W2604821579">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2604821579" target="W2981478815">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2095705004" target="W2964121744">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2937423263" target="W3005285695">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2937423263" target="W3116407756">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2937423263" target="W2963341956">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2937423263" target="W3116295307">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3005285695" target="W3004556320">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3005285695" target="W3092721880">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3004556320" target="W3092721880">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3028129654" target="W3199122706">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2912633173">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2626778328">
+  <data key="d3">8</data>
+</edge>
+<edge source="W3116407756" target="W2914507741">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2942470984">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2963341956">
+  <data key="d3">16</data>
+</edge>
+<edge source="W3116407756" target="W3181080360">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3181578141">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116407756" target="W2897803242">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2978017171">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W2980708516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3116295307">
+  <data key="d3">18</data>
+</edge>
+<edge source="W3116407756" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3135415245">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3156596102">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2964236337">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2979860911">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3126971858">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3200616687">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3201426476">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3209073925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W1999954155">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2295598076">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2983040767">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W3076947077">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3199243620">
+  <data key="d3">11</data>
+</edge>
+<edge source="W3116407756" target="W4200142573">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2896457183">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W3191403755">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W4289521569">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W4313904490">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4379260965">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4385399330">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3030030185">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W2970641574">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2908510526">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2949676527">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2979826702">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W4285060468">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4309314502">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4386566878">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W7217621103">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W2965373594">
+  <data key="d3">5</data>
+</edge>
+<edge source="W3116407756" target="W3153266325">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4210333430">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4226418765">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4285190530">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4312345396">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W1826790618">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2746265461">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2794515747">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W2953901787">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3102651160">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3186833834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4388043491">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3216007108">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4281722298">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4411711412">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116407756" target="W4386394268">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W4416679201">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4381737009">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116407756" target="W4388767667">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4403212107">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4408650634">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3103791312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W3166011273">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4297255516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116407756" target="W4378651623">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2739996966">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2788784374">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3116295307">
+  <data key="d3">14</data>
+</edge>
+<edge source="W2963341956" target="W2626778328">
+  <data key="d3">9</data>
+</edge>
+<edge source="W2963341956" target="W2914507741">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2942470984">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3005929844">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3011574394">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3181578141">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2963341956" target="W2952638691">
+  <data key="d3">5</data>
+</edge>
+<edge source="W2963341956" target="W2983040767">
+  <data key="d3">5</data>
+</edge>
+<edge source="W2963341956" target="W3084756066">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2963341956" target="W2897803242">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2978017171">
+  <data key="d3">4</data>
+</edge>
+<edge source="W2963341956" target="W2980708516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3006143072">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3135415245">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2963341956" target="W2970049541">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2900758626">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2965373594">
+  <data key="d3">4</data>
+</edge>
+<edge source="W2963341956" target="W2975059944">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2295598076">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3092085049">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3199243620">
+  <data key="d3">7</data>
+</edge>
+<edge source="W2963341956" target="W4284693641">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2979826702">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3191403755">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4294326309">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4385399330">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3030030185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2908510526">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W3208781936">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4285060468">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4309314502">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4386566878">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W7217621103">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4281722298">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4226418765">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W4408650634">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2963341956" target="W2927148761">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2788784374">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2626778328">
+  <data key="d3">6</data>
+</edge>
+<edge source="W3116295307" target="W2897803242">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2978017171">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116295307" target="W2980708516">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3135415245">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W1999954155">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W2114315281">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2983040767">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W3076947077">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3092085049">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3199243620">
+  <data key="d3">8</data>
+</edge>
+<edge source="W3116295307" target="W4284693641">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2896457183">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116295307" target="W3191403755">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2979826702">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116295307" target="W3048957408">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2970641574">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2908510526">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3208781936">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4285060468">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W7217621103">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2965373594">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116295307" target="W3030030185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3153266325">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3166550823">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4226418765">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4312345396">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4294326309">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4313892669">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4210827551">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4211111755">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4311313856">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4319585978">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4390362885">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3084756066">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2948729947">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3156333129">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4385694417">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2761229109">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W2974176770">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3127096501">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3166011273">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W3208310805">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4297255516">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W4391698562">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4403164372">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W4411711412">
+  <data key="d3">5</data>
+</edge>
+<edge source="W3116295307" target="W4384821139">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4394858072">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3181578141">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4386394268">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3116295307" target="W4401454022">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4416679201">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4402319805">
+  <data key="d3">4</data>
+</edge>
+<edge source="W3116295307" target="W4412735803">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3099570996">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3013908145">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W3103791312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116295307" target="W4362558246">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2897803242">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2978017171">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2980708516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W3006143072">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2965373594">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2975059944">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2983040767">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2896457183">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W2979826702">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W3199243620">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2626778328" target="W4309314502">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2626778328" target="W7217621103">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2626778328" target="W4281722298">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2914507741" target="W2942470984">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3181578141" target="W3181080360">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2952638691" target="W2983040767">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2952638691" target="W3084756066">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2952638691" target="W3135415245">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2952638691" target="W4220866756">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W2900758626">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W2975059944">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W2978017171">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W4200142573">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W2949676527">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2983040767" target="W4285060468">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W4386566878">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2983040767" target="W3211686893">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2897803242" target="W2978017171">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2897803242" target="W2980708516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2897803242" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2897803242" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2897803242" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2978017171" target="W2980708516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2978017171" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2978017171" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2978017171" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2978017171" target="W3135415245">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2978017171" target="W3092085049">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2980708516" target="W2981613521">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2980708516" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2980708516" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2981613521" target="W3103677861">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2981613521" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3103677861" target="W3122361193">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3135415245" target="W4220866756">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2964236337" target="W2979860911">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2964236337" target="W3126971858">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2964236337" target="W3200616687">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2964236337" target="W3201426476">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2964236337" target="W3209073925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979860911" target="W3126971858">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979860911" target="W3200616687">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979860911" target="W3201426476">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979860911" target="W3209073925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3126971858" target="W3200616687">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3126971858" target="W3201426476">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3126971858" target="W3209073925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3200616687" target="W3201426476">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3200616687" target="W3209073925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3201426476" target="W3209073925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2965373594" target="W3030030185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2965373594" target="W3199243620">
+  <data key="d3">3</data>
+</edge>
+<edge source="W2965373594" target="W4386394268">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2965373594" target="W4416679201">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092085049" target="W3092141763">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092085049" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092085049" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092085049" target="W4385336434">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3116890041" target="W4200490163">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3214766273" target="W4200377927">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3214766273" target="W4313288436">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4200377927" target="W4313288436">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1999954155" target="W2114315281">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1999954155" target="W3199243620">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W2295598076">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W4210810455">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W2979826702">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3199243620" target="W3048957408">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W2896457183">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W3030030185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W3153266325">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W4285190530">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W4312345396">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3199243620" target="W4386394268">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W4416679201">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W3103791312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3199243620" target="W4411711412">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3076947077" target="W3156333129">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3076947077" target="W4381737009">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2593297688" target="W3127365535">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W2561446306">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W2912711185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W2971420350">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W3092141763">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W2979826702">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2896457183" target="W4388679732">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4289521569" target="W4313904490">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4289521569" target="W4220916703">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3119962516" target="W3131684216">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2561446306" target="W2912711185">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2561446306" target="W2971420350">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2561446306" target="W3092141763">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2561446306" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2561446306" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2561446306" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2912711185" target="W2971420350">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2912711185" target="W3092141763">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2912711185" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2912711185" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2912711185" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2971420350" target="W3092141763">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2971420350" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2971420350" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2971420350" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092141763" target="W3095278059">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092141763" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092141763" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3092141763" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3095278059" target="W4236329806">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3095278059" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3095278059" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3095278059" target="W4385336434">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4236329806" target="W7160319835">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979826702" target="W3048957408">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979826702" target="W4285060468">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2979826702" target="W3153266325">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2949535404" target="W6963070471">
+  <data key="d3">2</data>
+</edge>
+<edge source="W6963070471" target="W3081681503">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4294326309" target="W3163723685">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4294326309" target="W4313892669">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3163723685" target="W4385336434">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4285060468" target="W4386566878">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4285060468" target="W2996035354">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4285060468" target="W3153266325">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4285060468" target="W4386566925">
+  <data key="d3">3</data>
+</edge>
+<edge source="W3080359515" target="W3169509819">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3153266325" target="W2996035354">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3153266325" target="W4386566925">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4226418765" target="W4312729100">
+  <data key="d3">3</data>
+</edge>
+<edge source="W4226418765" target="W3084926372">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4226418765" target="W3114754296">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4226418765" target="W4224287392">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4226418765" target="W4319778312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4226418765" target="W4402830475">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4226418765" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4312729100" target="W3084926372">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4312729100" target="W3114754296">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4312729100" target="W4224287392">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4312729100" target="W4319778312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4312729100" target="W4402830475">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4312729100" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W2746265461">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W2794515747">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W2953901787">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W3102651160">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W3186833834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W1826790618" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2746265461" target="W2794515747">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2746265461" target="W2953901787">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2746265461" target="W3102651160">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2746265461" target="W3186833834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2746265461" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2746265461" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2794515747" target="W2953901787">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2794515747" target="W3102651160">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2794515747" target="W3186833834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2794515747" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2794515747" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2953901787" target="W3102651160">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2953901787" target="W3186833834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2953901787" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2953901787" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3102651160" target="W3186833834">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3102651160" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3102651160" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3186833834" target="W3208602520">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3186833834" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3208602520" target="W4293768517">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4308083506" target="W4393471421">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4319585978" target="W4390362885">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3156333129" target="W4381737009">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2901229000" target="W2903781803">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2901229000" target="W4293222872">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2903781803" target="W4293222872">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3084926372" target="W3114754296">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3084926372" target="W4224287392">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3084926372" target="W4319778312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3084926372" target="W4402830475">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3084926372" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3114754296" target="W4224287392">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3114754296" target="W4319778312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3114754296" target="W4402830475">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3114754296" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4224287392" target="W4319778312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4224287392" target="W4402830475">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4224287392" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4319778312" target="W4402830475">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4319778312" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4402830475" target="W4404367176">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4362558246" target="W4405062702">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4385336434" target="W4387021727">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2974176770" target="W3208310805">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2974176770" target="W4391698562">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2974176770" target="W4411711412">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3208310805" target="W4391698562">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3208310805" target="W4411711412">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4391698562" target="W4411711412">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4411711412" target="W3127096501">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4411711412" target="W3166011273">
+  <data key="d3">3</data>
+</edge>
+<edge source="W4411711412" target="W4297255516">
+  <data key="d3">3</data>
+</edge>
+<edge source="W4411711412" target="W3103791312">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3127096501" target="W3166011273">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3127096501" target="W4297255516">
+  <data key="d3">2</data>
+</edge>
+<edge source="W3166011273" target="W4297255516">
+  <data key="d3">3</data>
+</edge>
+<edge source="W4405945128" target="W4416679201">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4416679201" target="W4386394268">
+  <data key="d3">2</data>
+</edge>
+<edge source="W4402319805" target="W4412735803">
+  <data key="d3">2</data>
+</edge>
+<edge source="W2996035354" target="W4386566925">
+  <data key="d3">2</data>
+</edge>
+</graph></graphml>

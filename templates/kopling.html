@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block isi %}
+<h1>Graf paper–paper (kopling bibliografis)</h1>
+<p class="m">Dua artikel terhubung jika mengutip referensi yang sama; bobot = jumlah referensi bersama.</p>
+{% with pakai=["s","top"] %}{% include "_par.html" %}{% endwith %}
+<div class="kartu">
+ <div><strong>{{ m.node }}</strong>artikel (node)</div>
+ <div><strong>{{ m.edge }}</strong>edge</div>
+ <div><strong>{{ m.density }}</strong>density</div>
+ <div><strong>{{ mod }}</strong>modularity</div>
+</div>
+{% include "_graf.html" %}
+<p class="unduh"><a href="/unduh/kopling_pasangan.csv?s={{ p.s }}">Pasangan (CSV)</a>
+<a href="/unduh/kopling.graphml?s={{ p.s }}">Graf (GraphML)</a></p>
+<h2>Pasangan artikel dengan referensi bersama terbanyak ({{ n_pasangan }} pasangan)</h2>
+<div class="wrap"><table>
+<tr><th>#</th><th>Artikel A</th><th>Artikel B</th><th>Referensi bersama</th></tr>
+{% for t in top_pasangan %}<tr><td>{{ loop.index }}</td><td>{{ t.a }}</td><td>{{ t.b }}</td><td><b>{{ t.w }}</b></td></tr>{% endfor %}
+</table></div>
+<h2>Klaster tema riset (Louvain)</h2>
+<div class="wrap"><table>
+<tr><th>Klaster</th><th>Anggota</th><th>Artikel teratas</th></tr>
+{% for c in klaster %}<tr><td>{{ c.no }}</td><td>{{ c.anggota }}</td><td>{{ c.top | join("; ") }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

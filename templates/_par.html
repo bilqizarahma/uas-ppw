@@ -1,0 +1,7 @@
+<form class="par" method="get">
+ {% if "k" in pakai %}<label>k: min. dikutip<input type="number" name="k" value="{{ p.k }}" min="1"></label>{% endif %}
+ {% if "w" in pakai %}<label>w: min. ko-sitasi<input type="number" name="w" value="{{ p.w }}" min="1"></label>{% endif %}
+ {% if "s" in pakai %}<label>s: min. referensi bersama<input type="number" name="s" value="{{ p.s }}" min="1"></label>{% endif %}
+ {% if "top" in pakai %}<label>node di gambar<input type="number" name="top" value="{{ p.top }}" min="10" max="120"></label>{% endif %}
+ <button>Terapkan</button>
+</form>

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block isi %}
+<h1>Ringkasan korpus</h1>
+<p class="m">Analisis sitasi, ko-sitasi, dan kopling bibliografis dari referensi tiap artikel hasil crawling SLR.</p>
+<div class="kartu">
+ <div><strong>{{ r.n_artikel }}</strong>artikel</div>
+ <div><strong>{{ r.n_dengan_ref }}</strong>artikel dengan referensi</div>
+ <div><strong>{{ r.n_ref_unik }}</strong>referensi unik</div>
+ <div><strong>{{ r.n_ref_total }}</strong>total sitasi</div>
+ <div><strong>{{ r.rata_ref }}</strong>rata-rata referensi / artikel</div>
+</div>
+<h2>15 referensi paling banyak dikutip</h2>
+<div class="wrap"><table>
+<tr><th>#</th><th>Referensi</th><th>Judul</th><th>Dikutip oleh (artikel)</th></tr>
+{% for t in teratas %}<tr><td>{{ loop.index }}</td><td>{{ t.label }}</td><td>{{ t.judul }}</td><td>{{ t.n }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

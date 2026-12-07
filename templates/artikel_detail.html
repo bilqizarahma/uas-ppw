@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block isi %}
+<h1>{{ a.judul }}</h1>
+<p class="m">DOI: {{ doi }} · {{ refs|length }} referensi terekstrak</p>
+<div class="wrap"><table>
+<tr><th>#</th><th>Referensi</th><th>Judul</th><th>Jurnal</th><th>DOI</th></tr>
+{% for rid, lab, m in refs %}<tr><td>{{ loop.index }}</td><td>{{ lab }}</td><td>{{ m.judul }}</td><td>{{ m.sumber }}</td><td>{{ m.doi }}</td></tr>{% endfor %}
+</table></div>
+<p><a href="/artikel">← Kembali</a></p>
+{% endblock %}

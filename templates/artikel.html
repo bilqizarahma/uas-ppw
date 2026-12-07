@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block isi %}
+<h1>Daftar artikel ({{ baris|length }})</h1>
+<div class="wrap"><table>
+<tr><th>Tahun</th><th>Judul</th><th>DOI</th><th>Referensi</th><th>Sumber data</th></tr>
+{% for doi, a in baris %}<tr><td>{{ a.tahun }}</td><td><a href="/artikel/{{ doi }}">{{ a.judul }}</a></td><td>{{ doi }}</td><td>{{ a.n_ref }}</td><td>{{ a.sumber }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block isi %}
+<h1>Sitasi langsung: karya paling berpengaruh</h1>
+<p class="m">Jumlah artikel dalam korpus yang mengutip tiap referensi. Hanya referensi dengan k ≥ {{ p.k }}.</p>
+{% with pakai=["k"] %}{% include "_par.html" %}{% endwith %}
+<div class="wrap"><table>
+<tr><th>#</th><th>Referensi</th><th>Judul</th><th>Jurnal</th><th>Tahun</th><th>Dikutip</th></tr>
+{% for b in baris %}<tr><td>{{ loop.index }}</td><td>{{ b.label }}</td><td>{{ b.judul }}</td><td>{{ b.sumber }}</td><td>{{ b.tahun }}</td><td>{{ b.n }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}

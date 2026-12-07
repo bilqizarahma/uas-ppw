@@ -1,0 +1,507 @@
+﻿ref_A,judul_A,ref_B,judul_B,jumlah_artikel_pengutip_bersama
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,18
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,16
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,14
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,11
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,10
+W2626778328,Attention Is All You Need,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,9
+W2626778328,Attention Is All You Need,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,8
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,8
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,7
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,6
+W2626778328,Attention Is All You Need,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,6
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,5
+W2952638691,How Multilingual is Multilingual BERT?,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,5
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,5
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,5
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,5
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3181578141,BERT Fine-Tuning for Sentiment Analysis on Indonesian Mobile Apps Reviews,4
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",4
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,4
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,4
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,4
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,4
+W2979826702,Transformers: State-of-the-Art Natural Language Processing,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,4
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,4
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,4
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4402319805,Detecting Online Gambling Promotions on Indonesian Twitter Using Text Mining Algorithm,4
+W1614298861,Efficient Estimation of Word Representations in Vector Space,W2250539671,Glove: Global Vectors for Word Representation,3
+W2064675550,Long Short-Term Memory,W2157331557,Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation,3
+W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,3
+W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,3
+W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,3
+W2595653137,Automated Hate Speech Detection and the Problem of Offensive Language,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,3
+W2604821579,"Hate Me, Hate Me Not: Hate Speech Detection on Facebook.",W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,3
+W3004556320,Using Naïve Bayes Classifier for Application Feedback Classification and Management in Bahasa Indonesia,W3005285695,Sentiment Analysis of Application User Feedback in Bahasa Indonesia Using Multinomial Naive Bayes,3
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3181578141,BERT Fine-Tuning for Sentiment Analysis on Indonesian Mobile Apps Reviews,3
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3084756066,Improving Indonesian Text Classification Using Multilingual Language Model,3
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3135415245,Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,3
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,3
+W2980708516,How to Fine-Tune BERT for Text Classification?,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,3
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3135415245,Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,3
+W2064675550,Long Short-Term Memory,W2339782372,Crowd sourcing disaster management: The complex nature of Twitter usage in Padang Indonesia,3
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,3
+W1999954155,Classifier chains for multi-label classification,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,3
+W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,3
+W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,3
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,3
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,3
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3191403755,Transfer Learning of Pre-trained Transformers for Covid-19 Hoax Detection in Indonesian Language,3
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4289521569,General Depression Detection Analysis Using IndoBERT Method,3
+W1832693441,Convolutional Neural Networks for Sentence Classification,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,3
+W2626778328,Attention Is All You Need,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,3
+W2979826702,Transformers: State-of-the-Art Natural Language Processing,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,3
+W3030030185,Comparing BERT Against Traditional Machine Learning Models in Text Classification,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,3
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,3
+W2626778328,Attention Is All You Need,W4309314502,Indonesian Hoax News Classification with Multilingual Transformer Model and BERTopic,3
+W2949676527,Optuna: A Next-generation Hyperparameter Optimization Framework,W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,3
+W2979826702,Transformers: State-of-the-Art Natural Language Processing,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,3
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W7217621103,Indonesian News Classification Using IndoBert,3
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,3
+W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,W4312345396,Hoax News Detection Analysis using IndoBERT Deep Learning Methodology,3
+W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,3
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3166011273,Detecting Cognitive Distortions from Patient-Therapist Interactions,3
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4297255516,Automated Detection of Cognitive Distortions in Text Exchanges Between Clinicians and People With Serious Mental Illness,3
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4403164372,Indonesian Fake News Classification Using Transfer Learning in CNN and LSTM,3
+W3166011273,Detecting Cognitive Distortions from Patient-Therapist Interactions,W4297255516,Automated Detection of Cognitive Distortions in Text Exchanges Between Clinicians and People With Serious Mental Illness,3
+W3166011273,Detecting Cognitive Distortions from Patient-Therapist Interactions,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,3
+W4297255516,Automated Detection of Cognitive Distortions in Text Exchanges Between Clinicians and People With Serious Mental Illness,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,3
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4386394268,Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach,3
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4386394268,Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach,3
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4381737009,Multi-label text classification of Indonesian customer reviews using bidirectional encoder representations from transformers language model,3
+W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",W4386566925,A Survey of Methods for Addressing Class Imbalance in Deep-Learning Based Natural Language Processing,3
+W2101234009,Scikit-learn: Machine Learning in Python,W2400574415,Relating personality types with user preferences in multiple entertainment domains,2
+W2101234009,Scikit-learn: Machine Learning in Python,W2423024114,Using Linguistic Cues for the Automatic Recognition of Personality in Conversation and Text,2
+W1614298861,Efficient Estimation of Word Representations in Vector Space,W1832693441,Convolutional Neural Networks for Sentence Classification,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2250539671,Glove: Global Vectors for Word Representation,2
+W2250539671,Glove: Global Vectors for Word Representation,W2962949934,Recent advances in convolutional neural networks,2
+W2064675550,Long Short-Term Memory,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2064675550,Long Short-Term Memory,W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,2
+W2064675550,Long Short-Term Memory,W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,2
+W2340954483,Abusive Language Detection in Online User Content,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2340954483,Abusive Language Detection in Online User Content,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2613977835,Deep Learning for Hate Speech Detection in Tweets,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2613977835,Deep Learning for Hate Speech Detection in Tweets,W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,2
+W2613977835,Deep Learning for Hate Speech Detection in Tweets,W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,2
+W2800030089,Ensemble Method for Indonesian Twitter Hate Speech Detection,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2800030089,Ensemble Method for Indonesian Twitter Hate Speech Detection,W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,2
+W2786021472,Cyberbullying comment classification on Indonesian Selebgram using support vector machine method,W2798620412,Indonesian Twitter Cyberbullying Detection using Text Classification and User Credibility,2
+W2148143831,SMOTE: Synthetic Minority Over-sampling Technique,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2962993339,Detecting Hate Speech in Social Media,2
+W2962993339,Detecting Hate Speech in Social Media,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2131744502,Distributed Representations of Sentences and Documents,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2153579005,Distributed Representations of Words and Phrases and their Compositionality,2
+W1924770834,Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling,W2153579005,Distributed Representations of Words and Phrases and their Compositionality,2
+W2064675550,Long Short-Term Memory,W2148143831,SMOTE: Synthetic Minority Over-sampling Technique,2
+W2330219538,A Review on Evaluation Metrics for Data Classification Evaluations,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2330219538,A Review on Evaluation Metrics for Data Classification Evaluations,W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,2
+W2330219538,A Review on Evaluation Metrics for Data Classification Evaluations,W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,2
+W2053325547,The Rwandan Genocide: Why Early Warning Failed,W2595653137,Automated Hate Speech Detection and the Problem of Offensive Language,2
+W2053325547,The Rwandan Genocide: Why Early Warning Failed,W2604821579,"Hate Me, Hate Me Not: Hate Speech Detection on Facebook.",2
+W2053325547,The Rwandan Genocide: Why Early Warning Failed,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2473555522,Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2473555522,Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter,W2936862019,Deep Learning-Based Implementation of Hate Speech Identification on Texts in Indonesian: Preliminary Study,2
+W2595653137,Automated Hate Speech Detection and the Problem of Offensive Language,W2604821579,"Hate Me, Hate Me Not: Hate Speech Detection on Facebook.",2
+W2595653137,Automated Hate Speech Detection and the Problem of Offensive Language,W2889171966,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,2
+W2064675550,Long Short-Term Memory,W2131774270,Bidirectional recurrent neural networks,2
+W2095705004,Dropout: a simple way to prevent neural networks from overfitting,W2964121744,Adam: A Method for Stochastic Optimization,2
+W2937423263,Text Classification Algorithms: A Survey,W3005285695,Sentiment Analysis of Application User Feedback in Bahasa Indonesia Using Multinomial Naive Bayes,2
+W3004556320,Using Naïve Bayes Classifier for Application Feedback Classification and Management in Bahasa Indonesia,W3092721880,A Comparison of Traditional Machine Learning Approaches for Supervised Feedback Classification in Bahasa Indonesia,2
+W3005285695,Sentiment Analysis of Application User Feedback in Bahasa Indonesia Using Multinomial Naive Bayes,W3092721880,A Comparison of Traditional Machine Learning Approaches for Supervised Feedback Classification in Bahasa Indonesia,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2916719435,Predicting the Type and Target of Offensive Posts in Social Media,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W3000239963,"Identification of hate speech and abusive language on indonesian Twitter using the Word2vec, part of speech and emoji features",2
+W2916719435,Predicting the Type and Target of Offensive Posts in Social Media,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3000239963,"Identification of hate speech and abusive language on indonesian Twitter using the Word2vec, part of speech and emoji features",2
+W3028129654,Detecting Hoaxes in Indonesian News Using TF/TDM and K Nearest Neighbor,W3199122706,Automatic Complaints Categorization Using Random Forest and Gradient Boosting,2
+W1614298861,Efficient Estimation of Word Representations in Vector Space,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W1614298861,Efficient Estimation of Word Representations in Vector Space,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2912633173,Hate Speech Detection for Indonesia Tweets Using Word Embedding And Gated Recurrent Unit,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2912916121,Indonesia Hate Speech Detection Using Deep Learning,2
+W2912633173,Hate Speech Detection for Indonesia Tweets Using Word Embedding And Gated Recurrent Unit,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2912916121,Indonesia Hate Speech Detection Using Deep Learning,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2739996966,Deep Learning for Extreme Multi-label Text Classification,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2788784374,Learning Word Vectors for 157 Languages,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2788784374,Learning Word Vectors for 157 Languages,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2914507741,Emotion Classification on Indonesian Twitter Dataset,W2942470984,A Model for Basic Emotions Using Observations of Behavior in Drosophila,2
+W2914507741,Emotion Classification on Indonesian Twitter Dataset,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2914507741,Emotion Classification on Indonesian Twitter Dataset,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2942470984,A Model for Basic Emotions Using Observations of Behavior in Drosophila,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2942470984,A Model for Basic Emotions Using Observations of Behavior in Drosophila,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3005929844,Utilizing BERT Intermediate Layers for Aspect Based Sentiment Analysis and Natural Language Inference,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3011574394,Pre-trained models for natural language processing: A survey,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3181080360,Large-Scale News Classification using BERT Language Model: Spark NLP Approach,2
+W3181080360,Large-Scale News Classification using BERT Language Model: Spark NLP Approach,W3181578141,BERT Fine-Tuning for Sentiment Analysis on Indonesian Mobile Apps Reviews,2
+W2952638691,How Multilingual is Multilingual BERT?,W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,2
+W2952638691,How Multilingual is Multilingual BERT?,W3084756066,Improving Indonesian Text Classification Using Multilingual Language Model,2
+W2626778328,Attention Is All You Need,W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,2
+W2626778328,Attention Is All You Need,W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",2
+W2626778328,Attention Is All You Need,W2980708516,How to Fine-Tune BERT for Text Classification?,2
+W2626778328,Attention Is All You Need,W2981613521,Hierarchical Transformers for Long Document Classification,2
+W2626778328,Attention Is All You Need,W3006143072,Systemic Risk Document Classification on Indonesian News Articles using Deep Learning and Active Learning,2
+W2626778328,Attention Is All You Need,W3103677861,CogLTX: Applying BERT to Long Texts,2
+W2626778328,Attention Is All You Need,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W2980708516,How to Fine-Tune BERT for Text Classification?,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W2981613521,Hierarchical Transformers for Long Document Classification,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W3103677861,CogLTX: Applying BERT to Long Texts,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2897803242,Indosum: A New Benchmark Dataset for Indonesian Text Summarization,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2980708516,How to Fine-Tune BERT for Text Classification?,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2981613521,Hierarchical Transformers for Long Document Classification,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3006143072,Systemic Risk Document Classification on Indonesian News Articles using Deep Learning and Active Learning,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3103677861,CogLTX: Applying BERT to Long Texts,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W2980708516,How to Fine-Tune BERT for Text Classification?,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W2981613521,Hierarchical Transformers for Long Document Classification,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W3103677861,CogLTX: Applying BERT to Long Texts,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W3135415245,Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,2
+W2980708516,How to Fine-Tune BERT for Text Classification?,W2981613521,Hierarchical Transformers for Long Document Classification,2
+W2980708516,How to Fine-Tune BERT for Text Classification?,W3103677861,CogLTX: Applying BERT to Long Texts,2
+W2980708516,How to Fine-Tune BERT for Text Classification?,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2980708516,How to Fine-Tune BERT for Text Classification?,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W2981613521,Hierarchical Transformers for Long Document Classification,W3103677861,CogLTX: Applying BERT to Long Texts,2
+W2981613521,Hierarchical Transformers for Long Document Classification,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2981613521,Hierarchical Transformers for Long Document Classification,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2981613521,Hierarchical Transformers for Long Document Classification,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W3103677861,CogLTX: Applying BERT to Long Texts,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3103677861,CogLTX: Applying BERT to Long Texts,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W3103677861,CogLTX: Applying BERT to Long Texts,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3122361193,Combining Feature Selection Methods with BERT: An In-depth Experimental Study of Long Text Classification,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3135415245,Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,2
+W2937423263,Text Classification Algorithms: A Survey,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3156596102,Costs to Consider in Adopting NLP for Your Business,2
+W2741065173,Using Convolutional Neural Networks to Classify Hate-Speech,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W2964236337,Deep learning for sentiment analysis: A survey,W2979860911,Target-Dependent Sentiment Classification With BERT,2
+W2964236337,Deep learning for sentiment analysis: A survey,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2964236337,Deep learning for sentiment analysis: A survey,W3126971858,High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model,2
+W2964236337,Deep learning for sentiment analysis: A survey,W3200616687,Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Communication,2
+W2964236337,Deep learning for sentiment analysis: A survey,W3201426476,Comparative Study of Sentiment Analysis Techniques,2
+W2964236337,Deep learning for sentiment analysis: A survey,W3209073925,Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,2
+W2979860911,Target-Dependent Sentiment Classification With BERT,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2979860911,Target-Dependent Sentiment Classification With BERT,W3126971858,High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model,2
+W2979860911,Target-Dependent Sentiment Classification With BERT,W3200616687,Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Communication,2
+W2979860911,Target-Dependent Sentiment Classification With BERT,W3201426476,Comparative Study of Sentiment Analysis Techniques,2
+W2979860911,Target-Dependent Sentiment Classification With BERT,W3209073925,Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3126971858,High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3200616687,Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Communication,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3201426476,Comparative Study of Sentiment Analysis Techniques,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3209073925,Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,2
+W3126971858,High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model,W3200616687,Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Communication,2
+W3126971858,High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model,W3201426476,Comparative Study of Sentiment Analysis Techniques,2
+W3126971858,High Accuracy Conversational AI Chatbot Using Deep Recurrent Neural Networks Based on BiLSTM Model,W3209073925,Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,2
+W3200616687,Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Communication,W3201426476,Comparative Study of Sentiment Analysis Techniques,2
+W3200616687,Promoting Democracy in the Digital Public Sphere: Applying Theoretical Ideals to Online Political Communication,W3209073925,Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,2
+W3201426476,Comparative Study of Sentiment Analysis Techniques,W3209073925,Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,2
+W2064675550,Long Short-Term Memory,W2626778328,Attention Is All You Need,2
+W2626778328,Attention Is All You Need,W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2970049541,Cross-lingual Language Model Pretraining,2
+W2595653137,Automated Hate Speech Detection and the Problem of Offensive Language,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2604821579,"Hate Me, Hate Me Not: Hate Speech Detection on Facebook.",W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2604821579,"Hate Me, Hate Me Not: Hate Speech Detection on Facebook.",W2981478815,A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W2981478815,A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W2981478815,A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3116890041,Indonesian Tweets Hate Speech Target Classification using Machine Learning,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W4200490163,Sentiment Analysis for Movie Review in Bahasa Indonesia Using BERT,2
+W3116890041,Indonesian Tweets Hate Speech Target Classification using Machine Learning,W4200490163,Sentiment Analysis for Movie Review in Bahasa Indonesia Using BERT,2
+W2626778328,Attention Is All You Need,W2975059944,ALBERT: A Lite BERT for Self-supervised Learning of Language Representations,2
+W2626778328,Attention Is All You Need,W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,2
+W2900758626,ML-Net: multi-label classification of biomedical texts with deep neural networks,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2900758626,ML-Net: multi-label classification of biomedical texts with deep neural networks,W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2975059944,ALBERT: A Lite BERT for Self-supervised Learning of Language Representations,2
+W2975059944,ALBERT: A Lite BERT for Self-supervised Learning of Language Representations,W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,2
+W3214766273,Natural Disaster on Twitter: Role of Feature Extraction Method of Word2Vec and Lexicon Based for Determining Direct Eyewitness,W4200377927,Analysis of New Features on the Performance of the Support Vector Machine Algorithm in Classification of Natural Disaster Messages,2
+W3214766273,Natural Disaster on Twitter: Role of Feature Extraction Method of Word2Vec and Lexicon Based for Determining Direct Eyewitness,W4313288436,Using Social Media Data to Monitor Natural Disaster: A Multi Dimension Convolutional Neural Network Approach with Word Embedding,2
+W4200377927,Analysis of New Features on the Performance of the Support Vector Machine Algorithm in Classification of Natural Disaster Messages,W4313288436,Using Social Media Data to Monitor Natural Disaster: A Multi Dimension Convolutional Neural Network Approach with Word Embedding,2
+W1999954155,Classifier chains for multi-label classification,W2114315281,A Review on Multi-Label Learning Algorithms,2
+W1999954155,Classifier chains for multi-label classification,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W1999954155,Classifier chains for multi-label classification,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W2114315281,A Review on Multi-Label Learning Algorithms,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2295598076,XGBoost: A Scalable Tree Boosting System,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2295598076,XGBoost: A Scalable Tree Boosting System,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2295598076,XGBoost: A Scalable Tree Boosting System,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4284693641,We Know You Are Living in Bali: Location Prediction of Twitter Users Using BERT Language Model,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,2
+W2978017171,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,2
+W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,W4200142573,Extreme Multilabel Text Classification on Indonesian Tax Court Ruling using Single Channel CNN and IndoBERT Embedding,2
+W3076947077,A Hybrid BERT Model That Incorporates Label Semantics via Adjustive Attention for Multi-Label Text Classification,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3076947077,A Hybrid BERT Model That Incorporates Label Semantics via Adjustive Attention for Multi-Label Text Classification,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4284693641,We Know You Are Living in Bali: Location Prediction of Twitter Users Using BERT Language Model,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4200142573,Extreme Multilabel Text Classification on Indonesian Tax Court Ruling using Single Channel CNN and IndoBERT Embedding,2
+W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,W4210810455,Twitter’s Hate Speech Multi-label Classification Using Bidirectional Long Short-term Memory (BiLSTM) Method,2
+W2593297688,Feature expansion using word embedding for tweet topic classification,W3127365535,Sentiment Analysis using Word2vec-CNN-BiLSTM Classification,2
+W2626778328,Attention Is All You Need,W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3191403755,Transfer Learning of Pre-trained Transformers for Covid-19 Hoax Detection in Indonesian Language,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4313904490,Personality Detection on Twitter Social Media Using IndoBERT Method,2
+W3119962516,Fake news detection: A hybrid CNN-RNN based deep learning approach,W3131684216,Hoax Analyzer for Indonesian News Using Deep Learning Models,2
+W4289521569,General Depression Detection Analysis Using IndoBERT Method,W4313904490,Personality Detection on Twitter Social Media Using IndoBERT Method,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2912711185,A new approach for query expansion using Wikipedia and WordNet,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W2912711185,A new approach for query expansion using Wikipedia and WordNet,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W2561446306,Word2vec semantic representation in multilabel classification for Indonesian news article,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2912711185,A new approach for query expansion using Wikipedia and WordNet,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W2912711185,A new approach for query expansion using Wikipedia and WordNet,W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,2
+W2912711185,A new approach for query expansion using Wikipedia and WordNet,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2912711185,A new approach for query expansion using Wikipedia and WordNet,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,2
+W2912711185,A new approach for query expansion using Wikipedia and WordNet,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W2912711185,A new approach for query expansion using Wikipedia and WordNet,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W2912711185,A new approach for query expansion using Wikipedia and WordNet,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2
+W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,2
+W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W2971420350,Query Expansion Based on Wikipedia Word Embedding and BabelNet Method for Searching Arabic Documents,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,W4236329806,Query Expansion using Lexical-Semantic Relations,2
+W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W4236329806,Query Expansion using Lexical-Semantic Relations,W7160319835,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2979826702,Transformers: State-of-the-Art Natural Language Processing,2
+W2949535404,"Aggregation, Clickbait and Their Effect on Perceptions of Journalistic Credibility and Quality",W6963070471,W6963070471,2
+W3081681503,CLICK-ID: A novel dataset for Indonesian clickbait headlines,W6963070471,W6963070471,2
+W2626778328,Attention Is All You Need,W2979826702,Transformers: State-of-the-Art Natural Language Processing,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W2979826702,Transformers: State-of-the-Art Natural Language Processing,2
+W2979826702,Transformers: State-of-the-Art Natural Language Processing,W3048957408,Metrics for Multi-Class Classification: an Overview,2
+W3048957408,Metrics for Multi-Class Classification: an Overview,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3048957408,Metrics for Multi-Class Classification: an Overview,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3191403755,Transfer Learning of Pre-trained Transformers for Covid-19 Hoax Detection in Indonesian Language,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4294326309,"Implementation of BERT, IndoBERT, and CNN-LSTM in Classifying Public Opinion about COVID-19 Vaccine in Indonesia",2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4385399330,Sentiment analysis of Indonesian reviews using fine-tuning IndoBERT and R-CNN,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4379260965,Comparison of LSTM and IndoBERT Method in Identifying Hoax on Twitter,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4385399330,Sentiment analysis of Indonesian reviews using fine-tuning IndoBERT and R-CNN,2
+W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,W4294326309,"Implementation of BERT, IndoBERT, and CNN-LSTM in Classifying Public Opinion about COVID-19 Vaccine in Indonesia",2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3030030185,Comparing BERT Against Traditional Machine Learning Models in Text Classification,2
+W2970641574,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2970641574,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2801887493,Hate speech detection in the Indonesian language: A dataset and preliminary study,W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W2626778328,Attention Is All You Need,W7217621103,Indonesian News Classification Using IndoBert,2
+W2908510526,Decoupled Weight Decay Regularization,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2908510526,Decoupled Weight Decay Regularization,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2908510526,Decoupled Weight Decay Regularization,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2949676527,Optuna: A Next-generation Hyperparameter Optimization Framework,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3208781936,Indonesia’s Fake News Detection using Transformer Network,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4309314502,Indonesian Hoax News Classification with Multilingual Transformer Model and BERTopic,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4386566878,NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W7217621103,Indonesian News Classification Using IndoBert,2
+W2979826702,Transformers: State-of-the-Art Natural Language Processing,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,W4386566878,NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3208781936,Indonesia’s Fake News Detection using Transformer Network,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W7217621103,Indonesian News Classification Using IndoBert,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4309314502,Indonesian Hoax News Classification with Multilingual Transformer Model and BERTopic,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4386566878,NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages,2
+W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",W4386566878,NusaX: Multilingual Parallel Sentiment Dataset for 10 Indonesian Local Languages,2
+W3080359515,Bi-LSTM Model to Increase Accuracy in Text Classification: Combining Word2vec CNN and Attention Mechanism,W3169509819,Deep Learning Techniques on Text Classification Using Natural Language Processing (NLP) In Social Healthcare Network: A Comprehensive Survey,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,W3030030185,Comparing BERT Against Traditional Machine Learning Models in Text Classification,2
+W2979826702,Transformers: State-of-the-Art Natural Language Processing,W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,2
+W3030030185,Comparing BERT Against Traditional Machine Learning Models in Text Classification,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3030030185,Comparing BERT Against Traditional Machine Learning Models in Text Classification,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3166550823,A Comparative Study of Using Pre-trained Language Models for Toxic Comment Classification,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4312345396,Hoax News Detection Analysis using IndoBERT Deep Learning Methodology,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4210333430,"A natural language processing model for supporting sustainable development goals: translating semantics, visualizing nexus, and connecting stakeholders",2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4285190530,TimeLMs: Diachronic Language Models from Twitter,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4312345396,Hoax News Detection Analysis using IndoBERT Deep Learning Methodology,2
+W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,W4285190530,TimeLMs: Diachronic Language Models from Twitter,2
+W1826790618,A Survey of Text Classification Algorithms,W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,2
+W1826790618,A Survey of Text Classification Algorithms,W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",2
+W1826790618,A Survey of Text Classification Algorithms,W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,2
+W1826790618,A Survey of Text Classification Algorithms,W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,2
+W1826790618,A Survey of Text Classification Algorithms,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W1826790618,A Survey of Text Classification Algorithms,W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,2
+W1826790618,A Survey of Text Classification Algorithms,W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W1826790618,A Survey of Text Classification Algorithms,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W2746265461,Urban resilience in extreme events: Analyzing online news and Twitter use during the 2016 Jakarta terror attack,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,2
+W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,2
+W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,2
+W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W2794515747,"Nepali news classification using Naïve Bayes, Support Vector Machines and Neural Networks",W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,2
+W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,2
+W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W2953901787,Empirical Study of Online News Classification Using Machine Learning Approaches,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,2
+W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W3102651160,Predicting Stock Price Falls Using News Data: Evidence from the Brazilian Market,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,2
+W3186833834,Text Guide: Improving the Quality of Long Text Classification by a Text Selection Method Based on Feature Importance,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W3208602520,Text Mining: open Source Tokenization Tools – An Analysis,W4293768517,Predictions of Indonesia Economic Phenomena Based on Online News Using Random Forest,2
+W2952638691,How Multilingual is Multilingual BERT?,W3135415245,Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,2
+W2952638691,How Multilingual is Multilingual BERT?,W4220866756,Multi-class sentiment analysis of urdu text using multilingual BERT,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4294326309,"Implementation of BERT, IndoBERT, and CNN-LSTM in Classifying Public Opinion about COVID-19 Vaccine in Indonesia",2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4313892669,BERT base model for toxic comment analysis on Indonesian social media,2
+W3135415245,Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,W4220866756,Multi-class sentiment analysis of urdu text using multilingual BERT,2
+W4294326309,"Implementation of BERT, IndoBERT, and CNN-LSTM in Classifying Public Opinion about COVID-19 Vaccine in Indonesia",W4313892669,BERT base model for toxic comment analysis on Indonesian social media,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4210827551,"A survey on sentiment analysis methods, applications, and challenges",2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4211111755,Text-Based Emotion Recognition in Indonesian Tweet using BERT,2
+W2064675550,Long Short-Term Memory,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W4308083506,Mining Digital Traces to Uncover Global Perception of Bali’s Topmost Destinations,W4393471421,Exploring Tourists’ Behavioral Patterns in Bali’s Top-Rated Destinations: Perception and Mobility,2
+W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4311313856,Improving IndoBERT for Sentiment Analysis on Indonesian Stock Trader Slang Language,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4319585978,BERT for Natural Language Processing in Bahasa Indonesia,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4390362885,Combination of BERT and Hybrid CNN-LSTM Models for Indonesia Dengue Tweets Classification,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4388043491,A Comprehensive Survey on Sentiment Analysis Techniques,2
+W4319585978,BERT for Natural Language Processing in Bahasa Indonesia,W4390362885,Combination of BERT and Hybrid CNN-LSTM Models for Indonesia Dengue Tweets Classification,2
+W2937423263,Text Classification Algorithms: A Survey,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2937423263,Text Classification Algorithms: A Survey,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3084756066,Improving Indonesian Text Classification Using Multilingual Language Model,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,W3092141763,Multi-label Classification of Indonesian Hate Speech on Twitter Using Support Vector Machines,2
+W2896457183,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4388679732,Indonesian multilabel classification using IndoBERT embedding and MBERT classification,2
+W2948729947,Large-Scale Multi-Label Text Classification on EU Legislation,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3076947077,A Hybrid BERT Model That Incorporates Label Semantics via Adjustive Attention for Multi-Label Text Classification,W3156333129,Deep Learning--based Text Classification: A Comprehensive Review,2
+W3076947077,A Hybrid BERT Model That Incorporates Label Semantics via Adjustive Attention for Multi-Label Text Classification,W4381737009,Multi-label text classification of Indonesian customer reviews using bidirectional encoder representations from transformers language model,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3156333129,Deep Learning--based Text Classification: A Comprehensive Review,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4385694417,Multi-Label Classification of Indonesian Online Toxicity using BERT and RoBERTa,2
+W3156333129,Deep Learning--based Text Classification: A Comprehensive Review,W4381737009,Multi-label text classification of Indonesian customer reviews using bidirectional encoder representations from transformers language model,2
+W2901229000,Text Classification Services Using Naïve Bayes for Bahasa Indonesia,W2903781803,Multi-Class Classification of Turkish Texts with Machine Learning Algorithms,2
+W2901229000,Text Classification Services Using Naïve Bayes for Bahasa Indonesia,W4293222872,Policy Text Classification Algorithm Based on Bert,2
+W2903781803,Multi-Class Classification of Turkish Texts with Machine Learning Algorithms,W4293222872,Policy Text Classification Algorithm Based on Bert,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W4402830475,A New Filter Feature Selection Method for Text Classification,2
+W3084926372,An Efficient Text Classification Using fastText for Bahasa Indonesia Documents Classification,W4404367176,A survey of text classification based on pre-trained language model,2
+W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,2
+W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,2
+W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,2
+W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,2
+W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,W4402830475,A New Filter Feature Selection Method for Text Classification,2
+W3114754296,A Comparison of Supervised Text Classification and Resampling Techniques for User Feedback in Bahasa Indonesia,W4404367176,A survey of text classification based on pre-trained language model,2
+W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,2
+W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,2
+W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,2
+W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,W4402830475,A New Filter Feature Selection Method for Text Classification,2
+W4224287392,Evaluation multi label feature selection for text classification using weighted borda count approach,W4404367176,A survey of text classification based on pre-trained language model,2
+W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,2
+W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,W4402830475,A New Filter Feature Selection Method for Text Classification,2
+W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,W4404367176,A survey of text classification based on pre-trained language model,2
+W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,2
+W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,W4402830475,A New Filter Feature Selection Method for Text Classification,2
+W4312729100,A Comparison of Multi-Label Text Classification Models in Research Articles Labeled With Sustainable Development Goals,W4404367176,A survey of text classification based on pre-trained language model,2
+W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,W4402830475,A New Filter Feature Selection Method for Text Classification,2
+W4319778312,Application Optimization of NLP System under Deep Learning Technology in Text Semantics and Text Classification,W4404367176,A survey of text classification based on pre-trained language model,2
+W4402830475,A New Filter Feature Selection Method for Text Classification,W4404367176,A survey of text classification based on pre-trained language model,2
+W4362558246,"A Survey of Sentiment Analysis: Approaches, Datasets, and Future Research",W4405062702,Sentiment Analysis of the Kampus Merdeka Program on Twitter Using Support Vector Machine and a Feature Extraction Comparison: TF-IDF vs. FastText,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,2
+W1832693441,Convolutional Neural Networks for Sentence Classification,W4385336434,Hate speech and abusive language detection in Indonesian social media: Progress and challenges,2
+W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,2
+W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,2
+W3092085049,Multilabel Classification of Hate Speech and Abusive Words on Indonesian Twitter Social Media,W4385336434,Hate speech and abusive language detection in Indonesian social media: Progress and challenges,2
+W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,2
+W3095278059,A survey of pre-processing techniques to improve short-text quality: a case study on hate speech detection on twitter,W4385336434,Hate speech and abusive language detection in Indonesian social media: Progress and challenges,2
+W3163723685,Hate Speech Detection in Indonesian Twitter Texts using Bidirectional Gated Recurrent Unit,W4385336434,Hate speech and abusive language detection in Indonesian social media: Progress and challenges,2
+W4385336434,Hate speech and abusive language detection in Indonesian social media: Progress and challenges,W4387021727,"Hate speech, toxicity detection in online social media: a recent survey of state of the art and opportunities",2
+W2626778328,Attention Is All You Need,W4281722298,Predicting the Category and the Length of Punishment in Indonesian Courts Based on Previous Court Decision Documents,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4281722298,Predicting the Category and the Length of Punishment in Indonesian Courts Based on Previous Court Decision Documents,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3216007108,Finetunning IndoBERT to Understand Indonesian Stock Trader Slang Language,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4281722298,Predicting the Category and the Length of Punishment in Indonesian Courts Based on Previous Court Decision Documents,2
+W2761229109,News Article Text Classification in Indonesian Language,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2974176770,Automatic Detection and Classification of Cognitive Distortions in Mental Health Text,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W2974176770,Automatic Detection and Classification of Cognitive Distortions in Mental Health Text,W3208310805,Automatic Detection and Classification of Cognitive Distortions in Journaling Text,2
+W2974176770,Automatic Detection and Classification of Cognitive Distortions in Mental Health Text,W4391698562,Detection and Classification of Cognitive Distortions: A Literature Review,2
+W2974176770,Automatic Detection and Classification of Cognitive Distortions in Mental Health Text,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3127096501,Individuals with depression express more distorted thinking on social media,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3208310805,Automatic Detection and Classification of Cognitive Distortions in Journaling Text,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4391698562,Detection and Classification of Cognitive Distortions: A Literature Review,2
+W3127096501,Individuals with depression express more distorted thinking on social media,W3166011273,Detecting Cognitive Distortions from Patient-Therapist Interactions,2
+W3127096501,Individuals with depression express more distorted thinking on social media,W4297255516,Automated Detection of Cognitive Distortions in Text Exchanges Between Clinicians and People With Serious Mental Illness,2
+W3127096501,Individuals with depression express more distorted thinking on social media,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,2
+W3208310805,Automatic Detection and Classification of Cognitive Distortions in Journaling Text,W4391698562,Detection and Classification of Cognitive Distortions: A Literature Review,2
+W3208310805,Automatic Detection and Classification of Cognitive Distortions in Journaling Text,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,2
+W4391698562,Detection and Classification of Cognitive Distortions: A Literature Review,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4384821139,Fraud detection with natural language processing,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4394858072,Spam detection for Youtube video comments using machine learning approaches,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W3181578141,BERT Fine-Tuning for Sentiment Analysis on Indonesian Mobile Apps Reviews,2
+W4405945128,Optimizing Aspect-Based Sentiment Analysis Using BERT for Comprehensive Analysis of Indonesian Student Feedback,W4416679201,Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data,2
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,W4386394268,Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach,2
+W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,W4416679201,Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4401454022,Named entity recognition on Indonesian legal documents: a dataset and study using transformer-based models,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4416679201,Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4416679201,Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data,2
+W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,W4386394268,Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach,2
+W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,W4416679201,Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data,2
+W4386394268,Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach,W4416679201,Performance Analysis of IndoBERT for Sentiment Classification in Indonesian Hotel Review Data,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4226418765,A Survey on Text Classification: From Traditional to Deep Learning,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4412735803,"Comparative Analysis of CNN, Transformers, and Traditional ML for Classifying Online Gambling Spam Comments in Indonesian",2
+W4402319805,Detecting Online Gambling Promotions on Indonesian Twitter Using Text Mining Algorithm,W4412735803,"Comparative Analysis of CNN, Transformers, and Traditional ML for Classifying Online Gambling Spam Comments in Indonesian",2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4388767667,Aspect-based sentiment analysis on student reviews using the Indo-Bert base model,2
+W3099570996,FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4403212107,Sentiment Analysis of TikTok Comments on Indonesian Presidential Elections Using IndoBERT,2
+W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,W3211686893,DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing,2
+W2996035354,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators,W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,2
+W2996035354,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W2996035354,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators,W4386566925,A Survey of Methods for Addressing Class Imbalance in Deep-Learning Based Natural Language Processing,2
+W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,W4285060468,"One Country, 700+ Languages: NLP Challenges for Underrepresented Languages and Dialects in Indonesia",2
+W3153266325,IndoNLG: Benchmark and Resources for Evaluating Indonesian Natural Language Generation,W4386566925,A Survey of Methods for Addressing Class Imbalance in Deep-Learning Based Natural Language Processing,2
+W4220916703,An hybrid deep learning approach for depression prediction from user tweets using feature-rich CNN and bi-directional LSTM,W4289521569,General Depression Detection Analysis Using IndoBERT Method,2
+W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,W4408650634,Exploring emotion classification of indonesian tweets using large scale transfer learning via IndoBERT,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4408650634,Exploring emotion classification of indonesian tweets using large scale transfer learning via IndoBERT,2
+W3013908145,Methods in predictive techniques for mental health status on social media: a critical review,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3103791312,On the State of Social Media Data for Mental Health Research,W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,2
+W3103791312,On the State of Social Media Data for Mental Health Research,W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,2
+W3103791312,On the State of Social Media Data for Mental Health Research,W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,2
+W3103791312,On the State of Social Media Data for Mental Health Research,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W3166011273,Detecting Cognitive Distortions from Patient-Therapist Interactions,2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4297255516,Automated Detection of Cognitive Distortions in Text Exchanges Between Clinicians and People With Serious Mental Illness,2
+W3199243620,IndoBERTweet: A Pretrained Language Model for Indonesian Twitter with Effective Domain-Specific Vocabulary Initialization,W4411711412,Dataset on cognitive distortions for text classification in Indonesian language,2
+W3116295307,IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP,W4362558246,"A Survey of Sentiment Analysis: Approaches, Datasets, and Future Research",2
+W3116407756,IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,W4378651623,Sentiment analysis of Indonesian datasets based on a hybrid deep-learning strategy,2
+W2927148761,Detection of Depression-Related Posts in Reddit Social Media Forum,W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2
+W2973089652,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,W4399907508,Offensive language detection in low resource languages: A use case of Persian language,2
