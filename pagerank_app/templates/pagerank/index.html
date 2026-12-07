@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Crawling & PageRank</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #f4f6fa; margin: 0; color: #1f2937; }
+    .wrap { max-width: 620px; margin: 50px auto; padding: 0 16px; }
+    .card { background: #fff; border-radius: 12px; padding: 28px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+    h1 { margin-top: 0; font-size: 1.5rem; }
+    p.sub { color: #6b7280; margin-top: -8px; }
+    label.title { display: block; font-weight: 600; margin: 18px 0 6px; font-size: .9rem; }
+    textarea, input[type=number] { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; font: inherit; }
+    textarea { min-height: 100px; resize: vertical; }
+    .help { color: #6b7280; font-size: .8rem; margin-top: 4px; display: block; }
+    .opt { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border: 1px solid #d1d5db;
+           border-radius: 8px; margin-bottom: 8px; cursor: pointer; }
+    .opt input { margin-top: 4px; }
+    .opt.active { border-color: #2563eb; background: #eff6ff; }
+    .opt b { display: block; }
+    .opt span { color: #6b7280; font-size: .85rem; }
+    #limitFields { margin: 4px 0 0 4px; padding-left: 12px; border-left: 3px solid #bfdbfe; }
+    #limitFields label { display: block; font-size: .85rem; margin: 10px 0 4px; font-weight: 600; }
+    #limitFields small { color: #6b7280; font-weight: 400; }
+    button { margin-top: 22px; width: 100%; padding: 12px; background: #2563eb; color: #fff;
+             border: 0; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    button:disabled { background: #93c5fd; cursor: wait; }
+    .err { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 8px; margin-bottom: 8px; }
+    .warn { display: none; background: #fef3c7; color: #92400e; padding: 10px; border-radius: 8px;
+            font-size: .85rem; margin-top: 8px; }
+    .foot { color: #6b7280; display: block; margin-top: 10px; }
+    .back { display: inline-block; margin-bottom: 14px; color: #2563eb; text-decoration: none; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <a href="/" class="back">&larr; Kembali ke Analisis Bibliometrik</a>
+  <div class="card">
+    <h1>Web Crawling & Analisis PageRank</h1>
+    <p class="sub">Masukkan link website, sistem akan menelusuri tautannya dan menghitung PageRank.</p>
+
+    {% if error %}<div class="err">{{ error }}</div>{% endif %}
+
+    <form method="post" action="{{ url_for('pagerank.crawl') }}" id="form">
+      <label class="title" for="urls">Link website (satu link per baris)</label>
+      <textarea name="urls" id="urls" placeholder="https://contoh.com" required></textarea>
+
+      <label class="title" for="max_depth">Batas kedalaman</label>
+      <input type="number" name="max_depth" id="max_depth" value="2" min="1" max="50" required>
+      <span class="help">
+        Dihitung per website. 0 = website yang kamu masukkan. 1 = website yang ditaut langsung dari website itu. 2 = ditambah website yang ditaut dari website-website tadi, dan seterusnya.
+      </span>
+
+      <label class="title">Batas jumlah halaman</label>
+
+      <label class="opt" id="optUnlimited">
+        <input type="radio" name="limit_type" value="unlimited">
+        <div><b>Tanpa batas</b>
+          <span>Semua tautan sampai batas kedalaman terus ditelusuri sampai tidak ada link baru.</span></div>
+      </label>
+
+      <label class="opt active" id="optLimited">
+        <input type="radio" name="limit_type" value="limited" checked>
+        <div><b>Batasi jumlah halaman</b>
+          <span>Crawling berhenti setelah mencapai jumlah yang kamu tentukan.</span></div>
+      </label>
+
+      <div id="limitFields">
+        <label for="max_pages">Maksimal halaman yang dikunjungi</label>
+        <input type="number" name="max_pages" id="max_pages" value="100" min="1">
+        <label for="per_domain">Maksimal halaman per website <small>(opsional, kosongkan = tanpa batas)</small></label>
+        <input type="number" name="per_domain" id="per_domain" min="1" value="10" placeholder="contoh: 10">
+      </div>
+
+      <div class="warn" id="warn">
+        Tanpa batas jumlah halaman dan dengan kedalaman besar, proses bisa berjalan sangat lama untuk website besar.
+        Disarankan memakai website berukuran kecil atau kedalaman kecil.
+      </div>
+
+      <button type="submit" id="btn">Mulai Crawling</button>
+      <small class="foot">Proses bisa memakan waktu. Mohon tunggu sampai hasil tampil.</small>
+    </form>
+  </div>
+</div>
+
+<script>
+  const radios = document.querySelectorAll('input[name=limit_type]');
+  const fields = document.getElementById('limitFields');
+  const warn = document.getElementById('warn');
+  const optU = document.getElementById('optUnlimited');
+  const optL = document.getElementById('optLimited');
+  const maxPages = document.getElementById('max_pages');
+
+  function update() {
+    const unlimited = document.querySelector('input[name=limit_type]:checked').value === 'unlimited';
+    fields.style.display = unlimited ? 'none' : 'block';
+    warn.style.display = unlimited ? 'block' : 'none';
+    maxPages.required = !unlimited;
+    optU.classList.toggle('active', unlimited);
+    optL.classList.toggle('active', !unlimited);
+  }
+  radios.forEach(r => r.addEventListener('change', update));
+  update();
+
+  document.getElementById('form').addEventListener('submit', function () {
+    const b = document.getElementById('btn');
+    b.disabled = true; b.textContent = 'Sedang crawling... mohon tunggu';
+  });
+</script>
+</body>
+</html>

@@ -2,9 +2,9 @@
 """
 Aplikasi web analisis bibliometrik berbasis graf untuk SLR.
 Membaca data/referensi_per_artikel.csv (hasil ekstrak_referensi.py), lalu menampilkan:
-  - sitasi langsung (karya paling banyak dikutip)
-  - ko-sitasi (dua referensi dikutip bersama) + peringkat tertinggi
-  - kopling bibliografis (graf paper-paper)
+- sitasi langsung (karya paling banyak dikutip)
+- ko-sitasi (dua referensi dikutip bersama) + peringkat tertinggi
+- kopling bibliografis (graf paper-paper)
 """
 import csv
 import io
@@ -15,8 +15,11 @@ from pathlib import Path
 from flask import Flask, Response, abort, jsonify, render_template, request
 
 import analisis as an
+from pagerank_app.routes import pagerank_bp
 
 app = Flask(__name__)
+app.register_blueprint(pagerank_bp, url_prefix="/pagerank")
+
 DATA_DIR = Path(os.environ.get("DATA_DIR", "data"))
 
 _cache = {"mtime": None, "data": None}

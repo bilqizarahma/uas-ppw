@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hasil Crawling & PageRank</title>
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; background: #f4f6fa; margin: 0; color: #1f2937; }
+    .wrap { max-width: 1200px; margin: 30px auto; padding: 0 16px; }
+    .card { background: #fff; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(0,0,0,.06); margin-bottom: 20px; }
+    h1 { margin: 0 0 4px; font-size: 1.5rem; }
+    h2 { margin-top: 0; font-size: 1.15rem; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 14px; }
+    .stat { background: #eff6ff; border-radius: 10px; padding: 12px; }
+    .stat b { display: block; font-size: 1.3rem; color: #1d4ed8; }
+    .top { background: #fef3c7; border-left: 5px solid #f59e0b; padding: 14px; border-radius: 8px; margin-top: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e5e7eb; word-break: break-all; }
+    th { background: #f9fafb; }
+    .actions a { display: inline-block; margin-right: 10px; padding: 8px 14px; border-radius: 8px;
+                 background: #2563eb; color: #fff; text-decoration: none; font-size: .9rem; }
+    .actions a.sec { background: #6b7280; }
+    details summary { cursor: pointer; font-weight: 600; }
+    .scroll { max-height: 360px; overflow: auto; }
+
+    /* ===== Graph ===== */
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+    .toolbar input { flex: 1; min-width: 200px; padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; font: inherit; }
+    .toolbar select { padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; font: inherit; font-size: .9rem; background: #fff; }
+    .toolbar button { padding: 9px 14px; border: 0; border-radius: 8px; background: #e5e7eb; cursor: pointer; font: inherit; font-size: .9rem; }
+    .toolbar button:hover { background: #d1d5db; }
+    .toolbar button.primary { background: #2563eb; color: #fff; }
+    .toolbar button.primary:hover { background: #1d4ed8; }
+    .graph-layout { display: grid; grid-template-columns: 1fr 300px; gap: 14px; }
+    #graphWrap { position: relative; height: 680px; border-radius: 12px; overflow: hidden;
+                 background: radial-gradient(circle at 50% 40%, #ffffff 0%, #eef2f9 100%); border: 1px solid #e5e7eb; }
+    #graph { width: 100%; height: 100%; }
+    #loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+               background: rgba(255,255,255,.85); font-weight: 600; color: #374151; z-index: 5; flex-direction: column; gap: 10px; }
+    .bar { width: 220px; height: 6px; background: #e5e7eb; border-radius: 4px; overflow: hidden; }
+    .bar > div { height: 100%; width: 0%; background: #2563eb; transition: width .15s; }
+    .legend { position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,.92); padding: 8px 12px;
+              border-radius: 8px; font-size: .75rem; color: #4b5563; z-index: 4; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+    .legend .grad { width: 160px; height: 8px; border-radius: 4px; margin: 4px 0 2px;
+                    background: linear-gradient(90deg, hsl(215,70%,62%), hsl(170,72%,55%), hsl(100,74%,55%), hsl(50,80%,56%), hsl(25,85%,56%)); }
+    .legend .row { display: flex; justify-content: space-between; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 4px; max-width: 260px; }
+    .chips span { display: inline-flex; align-items: center; gap: 4px; }
+    .chips i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+    .hint { position: absolute; right: 14px; bottom: 14px; background: rgba(255,255,255,.92); padding: 6px 10px;
+            border-radius: 8px; font-size: .72rem; color: #6b7280; z-index: 4; }
+    #panel { border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px; height: 680px; overflow: auto; background: #fff; font-size: .85rem; }
+    #panel h3 { margin: 0 0 6px; font-size: 1rem; word-break: break-all; }
+    #panel .meta { color: #6b7280; margin-bottom: 10px; white-space: pre-line; }
+    #panel h4 { margin: 14px 0 6px; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: #6b7280; }
+    #panel ul { list-style: none; padding: 0; margin: 0; }
+    #panel li { padding: 5px 8px; border-radius: 6px; cursor: pointer; word-break: break-all; }
+    #panel li:hover { background: #eff6ff; color: #1d4ed8; }
+    #panel .empty { color: #9ca3af; }
+
+    /* ===== Bukti tautan ===== */
+    .ev-search { width: 100%; padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; font: inherit; margin-bottom: 10px; }
+    .ev-note { color: #6b7280; font-size: .85rem; margin: -6px 0 12px; }
+    #evTable a { color: #1d4ed8; text-decoration: none; }
+    #evTable a:hover { text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .graph-layout { grid-template-columns: 1fr; }
+      #panel { height: auto; max-height: 320px; }
+      #graphWrap { height: 520px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <h1>Hasil Crawling & PageRank</h1>
+    <div class="actions" style="margin:10px 0">
+      <a href="{{ url_for('pagerank.index') }}">← Crawling baru</a>
+      <a class="sec" href="{{ url_for('pagerank.download', rid=rid) }}">Unduh CSV</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>{{ res.n_nodes }}</b>Node ({{ 'website' if res.mode == 'domain' else 'halaman' }})</div>
+      <div class="stat"><b>{{ res.n_edges }}</b>Edge (tautan)</div>
+      <div class="stat"><b>{{ res.log|length }}</b>Halaman dikunjungi</div>
+      <div class="stat"><b>{{ res.max_depth }}</b>Batas kedalaman website</div>
+      <div class="stat"><b>{{ res.damping }}</b>Damping factor</div>
+      <div class="stat"><b>{{ res.iterasi }}</b>Iterasi konvergen</div>
+    </div>
+    {% if res.table %}
+    <div class="top">
+      <strong>Website dengan tingkat kepentingan tertinggi:</strong><br>
+      {{ res.table[0].node }} — PageRank {{ '%.6f'|format(res.table[0].score) }}
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="card">
+    <h2>Visualisasi Graph</h2>
+    <div class="toolbar">
+      <input type="text" id="search" placeholder="Cari website lalu tekan Enter...">
+      <select id="colorMode">
+        <option value="pr">Warna: PageRank</option>
+        <option value="depth">Warna: Kedalaman</option>
+      </select>
+      <button id="btnReset">Reset tampilan</button>
+      <button id="btnFull" class="primary">Layar penuh</button>
+    </div>
+
+    <div class="graph-layout">
+      <div id="graphWrap">
+        <div id="loading">
+          <div>Menata graph...</div>
+          <div class="bar"><div id="barFill"></div></div>
+        </div>
+        <div id="graph"></div>
+        <div class="legend" id="legendPR">
+          PageRank
+          <div class="grad"></div>
+          <div class="row"><span>rendah</span><span>tinggi</span></div>
+        </div>
+        <div class="legend" id="legendDepth" style="display:none">
+          Kedalaman (jumlah klik dari link awal)
+          <div class="chips" id="depthChips"></div>
+        </div>
+        <div class="hint">Klik node untuk fokus · scroll untuk zoom · geser untuk memindahkan</div>
+      </div>
+
+      <div id="panel">
+        <div class="empty">Klik sebuah node di graph untuk melihat detail dan daftar tautannya.</div>
+      </div>
+    </div>
+  </div>
+
+  {% if res.evidence %}
+  <div class="card">
+    <h2>Bukti Tautan</h2>
+    <p class="ev-note">
+      Setiap garis di graph disertai contoh (maks. 3) halaman tempat tautan itu ditemukan.
+      Untuk memverifikasi: buka "Halaman sumber", tekan Ctrl+U, lalu cari nama website tujuan.
+    </p>
+    <input type="text" id="evSearch" class="ev-search" placeholder="Filter berdasarkan nama website (asal atau tujuan)...">
+    <div class="scroll">
+      <table id="evTable">
+        <thead><tr><th>Website asal</th><th>Website tujuan</th><th>Halaman sumber</th><th>Tautan yang ditemukan</th></tr></thead>
+        <tbody>
+          {% for e in res.evidence %}
+          <tr>
+            <td>{{ e.src }}</td>
+            <td>{{ e.dst }}</td>
+            <td><a href="{{ e.page }}" target="_blank" rel="noopener noreferrer">{{ e.page }}</a></td>
+            <td><a href="{{ e.link }}" target="_blank" rel="noopener noreferrer">{{ e.link }}</a></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="card">
+    <h2>Ranking PageRank</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>#</th><th>Node</th><th>PageRank</th><th>In-link</th><th>Out-link</th><th>Kedalaman</th></tr></thead>
+        <tbody>
+          {% for r in res.table %}
+          <tr>
+            <td>{{ r.rank }}</td>
+            <td>{{ r.node }}</td>
+            <td>{{ '%.6f'|format(r.score) }}</td>
+            <td>{{ r.in }}</td>
+            <td>{{ r.out }}</td>
+            <td>{{ r.depth }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <details>
+      <summary>Log crawling ({{ res.log|length }} halaman)</summary>
+      <div class="scroll" style="margin-top:10px">
+        <table>
+          <thead><tr><th>URL</th><th>Kedalaman website</th><th>Status</th><th>Jumlah link</th></tr></thead>
+          <tbody>
+            {% for l in res.log %}
+            <tr><td>{{ l.url }}</td><td>{{ l.depth }}</td><td>{{ l.status }}</td><td>{{ l.links }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</div>
+
+<script>
+  const nodesData = {{ graph_nodes|tojson }};
+  const edgesData = {{ graph_edges|tojson }};
+
+  const TOP_LABELS = 15;      // jumlah node berlabel saat zoom jauh
+  const LABEL_ZOOM = 0.7;     // di atas skala ini, semua label tampil
+
+  // ---------- Warna berdasarkan PageRank ----------
+  function colorFor(t) {
+    const hue = 215 - t * 190;            // biru -> oranye
+    const sat = 70 + t * 15;
+    const light = 62 - t * 6;
+    return {
+      background: 'hsl(' + hue + ', ' + sat + '%, ' + light + '%)',
+      border: 'hsl(' + hue + ', ' + sat + '%, ' + (light - 18) + '%)',
+      highlight: {
+        background: 'hsl(' + hue + ', ' + sat + '%, ' + (light + 6) + '%)',
+        border: 'hsl(' + hue + ', ' + sat + '%, ' + (light - 24) + '%)'
+      }
+    };
+  }
+
+  // ---------- Warna berdasarkan kedalaman ----------
+  const maxDepthSeen = Math.max.apply(null, nodesData.map(function (n) { return n.depth || 0; }).concat([0]));
+  function depthColor(d) {
+    const t = maxDepthSeen === 0 ? 0 : d / maxDepthSeen;
+    const hue = 20 + t * 195;             // oranye (dekat) -> biru (jauh)
+    return {
+      background: 'hsl(' + hue + ', 75%, 58%)',
+      border: 'hsl(' + hue + ', 75%, 38%)',
+      highlight: { background: 'hsl(' + hue + ', 75%, 64%)', border: 'hsl(' + hue + ', 75%, 32%)' }
+    };
+  }
+
+  // ---------- Data node & edge ----------
+  const baseNodes = nodesData.map(function (n, i) {
+    const ratio = Math.max(0, (n.value - 5) / 40);
+    const col = colorFor(Math.sqrt(ratio));
+    return {
+      id: n.id,
+      fullLabel: n.label,
+      label: i < TOP_LABELS ? n.label : '',
+      value: n.value,
+      title: n.title,
+      color: col,
+      baseColor: col,
+      prColor: col,
+      depthColor: depthColor(n.depth || 0),
+      depth: n.depth || 0,
+      borderWidth: i === 0 ? 4 : 2,
+      rank: i + 1
+    };
+  });
+
+  const baseEdges = edgesData.map(function (e, i) {
+    return { id: i, from: e.from, to: e.to };
+  });
+
+  const nodeMap = {};
+  baseNodes.forEach(function (n) { nodeMap[n.id] = n; });
+
+  const outMap = {}, inMap = {};
+  baseNodes.forEach(function (n) { outMap[n.id] = []; inMap[n.id] = []; });
+  baseEdges.forEach(function (e) {
+    outMap[e.from].push(e.to);
+    inMap[e.to].push(e.from);
+  });
+
+  const nodes = new vis.DataSet(baseNodes);
+  const edges = new vis.DataSet(baseEdges.map(function (e) {
+    return Object.assign({}, e, { color: { color: '#94a3b8', opacity: 0.45 }, width: 1 });
+  }));
+
+  // ---------- Network ----------
+  const container = document.getElementById('graph');
+  const network = new vis.Network(container, { nodes: nodes, edges: edges }, {
+    nodes: {
+      shape: 'dot',
+      scaling: { min: 8, max: 42 },
+      font: { size: 13, color: '#1f2937', strokeWidth: 4, strokeColor: '#ffffff' },
+      shadow: { enabled: true, size: 6, x: 0, y: 2, color: 'rgba(0,0,0,0.18)' }
+    },
+    edges: {
+      arrows: { to: { enabled: true, scaleFactor: 0.5 } },
+      smooth: { type: 'continuous' },
+      selectionWidth: 2,
+      hoverWidth: 1.5
+    },
+    physics: {
+      solver: 'forceAtlas2Based',
+      forceAtlas2Based: {
+        gravitationalConstant: -70,
+        centralGravity: 0.008,
+        springLength: 150,
+        springConstant: 0.05,
+        damping: 0.6,
+        avoidOverlap: 0.7
+      },
+      maxVelocity: 30,
+      minVelocity: 0.75,
+      stabilization: { enabled: true, iterations: 400, updateInterval: 25, fit: false }
+    },
+    interaction: {
+      hover: true,
+      tooltipDelay: 120,
+      zoomSpeed: 0.6,
+      hideEdgesOnDrag: false,
+      navigationButtons: false
+    }
+  });
+
+  // ---------- Loading + kunci layout setelah stabil ----------
+  const loading = document.getElementById('loading');
+  const barFill = document.getElementById('barFill');
+
+  network.on('stabilizationProgress', function (p) {
+    barFill.style.width = Math.round((p.iterations / p.total) * 100) + '%';
+  });
+
+  network.once('stabilizationIterationsDone', function () {
+    network.setOptions({ physics: { enabled: false } });   // graph diam
+    loading.style.display = 'none';
+    network.fit({ animation: { duration: 900, easingFunction: 'easeInOutQuad' } });
+  });
+
+  // Pengaman: jika penataan tidak selesai, sembunyikan loading setelah 20 detik
+  setTimeout(function () {
+    if (loading.style.display !== 'none') {
+      network.setOptions({ physics: { enabled: false } });
+      loading.style.display = 'none';
+      network.fit();
+    }
+  }, 20000);
+
+  // ---------- Gerak pelan hanya saat node digeser ----------
+  let settleTimer = null;
+  network.on('dragStart', function (p) {
+    if (!p.nodes.length) return;
+    clearTimeout(settleTimer);
+    network.setOptions({
+      physics: {
+        enabled: true,
+        solver: 'forceAtlas2Based',
+        forceAtlas2Based: { gravitationalConstant: -40, centralGravity: 0.004, springLength: 150,
+                            springConstant: 0.03, damping: 0.9, avoidOverlap: 0.7 },
+        maxVelocity: 6,
+        minVelocity: 0.2,
+        stabilization: { enabled: false }
+      }
+    });
+  });
+  network.on('dragEnd', function (p) {
+    if (!p.nodes.length) return;
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(function () {
+      network.setOptions({ physics: { enabled: false } });
+    }, 2200);
+  });
+
+  // ---------- Label menyesuaikan zoom ----------
+  let selectedId = null;
+  let allLabels = false;
+
+  function applyLabels(show) {
+    if (selectedId !== null) return;
+    allLabels = show;
+    nodes.update(baseNodes.map(function (n, i) {
+      return { id: n.id, label: (show || i < TOP_LABELS) ? n.fullLabel : '' };
+    }));
+  }
+
+  network.on('zoom', function (p) {
+    const show = p.scale >= LABEL_ZOOM;
+    if (show !== allLabels) applyLabels(show);
+  });
+
+  // ---------- Fokus pada node terpilih ----------
+  const panel = document.getElementById('panel');
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function listHtml(ids) {
+    if (!ids.length) return '<div class="empty">Tidak ada</div>';
+    return '<ul>' + ids.map(function (id) {
+      return '<li data-id="' + escapeHtml(id) + '">' + escapeHtml(id) + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  function showPanel(id) {
+    const n = nodeMap[id];
+    const info = n.title.split('\n').slice(1).join('\n');   // PageRank, In/Out, Kedalaman, Status
+    const outs = Array.from(new Set(outMap[id]));
+    const ins = Array.from(new Set(inMap[id]));
+    panel.innerHTML =
+      '<h3>' + escapeHtml(id) + '</h3>' +
+      '<div class="meta">Peringkat #' + n.rank + '\n' + escapeHtml(info) + '</div>' +
+      '<h4>Menaut ke (' + outs.length + ')</h4>' + listHtml(outs) +
+      '<h4>Ditaut oleh (' + ins.length + ')</h4>' + listHtml(ins);
+  }
+
+  function highlight(id) {
+    selectedId = id;
+    const near = new Set(network.getConnectedNodes(id));
+    near.add(id);
+    const nearEdges = new Set(network.getConnectedEdges(id));
+
+    nodes.update(baseNodes.map(function (n) {
+      return near.has(n.id)
+        ? { id: n.id, color: n.baseColor, label: n.fullLabel }
+        : { id: n.id, color: { background: '#e5e7eb', border: '#d1d5db' }, label: '' };
+    }));
+    edges.update(baseEdges.map(function (e) {
+      return nearEdges.has(e.id)
+        ? { id: e.id, color: { color: '#2563eb', opacity: 1 }, width: 2 }
+        : { id: e.id, color: { color: '#cbd5e1', opacity: 0.12 }, width: 1 };
+    }));
+    showPanel(id);
+  }
+
+  function resetHighlight() {
+    selectedId = null;
+    nodes.update(baseNodes.map(function (n, i) {
+      return { id: n.id, color: n.baseColor, label: (allLabels || i < TOP_LABELS) ? n.fullLabel : '' };
+    }));
+    edges.update(baseEdges.map(function (e) {
+      return { id: e.id, color: { color: '#94a3b8', opacity: 0.45 }, width: 1 };
+    }));
+    panel.innerHTML = '<div class="empty">Klik sebuah node di graph untuk melihat detail dan daftar tautannya.</div>';
+  }
+
+  network.on('click', function (p) {
+    if (p.nodes.length) highlight(p.nodes[0]);
+    else if (selectedId !== null) resetHighlight();
+  });
+
+  // Klik item di panel -> pindah fokus
+  panel.addEventListener('click', function (ev) {
+    const li = ev.target.closest('li[data-id]');
+    if (!li) return;
+    const id = li.getAttribute('data-id');
+    highlight(id);
+    network.focus(id, { scale: 1.1, animation: { duration: 600, easingFunction: 'easeInOutQuad' } });
+  });
+
+  // ---------- Pencarian ----------
+  document.getElementById('search').addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Enter') return;
+    const q = this.value.trim().toLowerCase();
+    if (!q) { resetHighlight(); return; }
+    const found = baseNodes.find(function (n) { return n.id.toLowerCase().indexOf(q) !== -1; });
+    if (!found) { this.style.borderColor = '#dc2626'; return; }
+    this.style.borderColor = '';
+    highlight(found.id);
+    network.focus(found.id, { scale: 1.2, animation: { duration: 700, easingFunction: 'easeInOutQuad' } });
+  });
+
+  // ---------- Tombol ----------
+  document.getElementById('btnReset').addEventListener('click', function () {
+    resetHighlight();
+    document.getElementById('search').value = '';
+    network.fit({ animation: { duration: 700, easingFunction: 'easeInOutQuad' } });
+  });
+
+  document.getElementById('btnFull').addEventListener('click', function () {
+    const el = document.getElementById('graphWrap');
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (el.requestFullscreen) el.requestFullscreen();
+  });
+  document.addEventListener('fullscreenchange', function () {
+    setTimeout(function () { network.redraw(); network.fit(); }, 150);
+  });
+
+  // ---------- Ganti mode warna: PageRank / Kedalaman ----------
+  const legendPR = document.getElementById('legendPR');
+  const legendDepth = document.getElementById('legendDepth');
+  const chipsEl = document.getElementById('depthChips');
+  let chipsHtml = '';
+  for (let d = 0; d <= maxDepthSeen; d++) {
+    chipsHtml += '<span><i style="background:' + depthColor(d).background + '"></i>' + d + '</span>';
+  }
+  chipsEl.innerHTML = chipsHtml;
+
+  document.getElementById('colorMode').addEventListener('change', function () {
+    const byDepth = this.value === 'depth';
+    baseNodes.forEach(function (n) { n.baseColor = byDepth ? n.depthColor : n.prColor; });
+    if (selectedId !== null) highlight(selectedId);   // pertahankan fokus, warna baru
+    else resetHighlight();
+    legendPR.style.display = byDepth ? 'none' : 'block';
+    legendDepth.style.display = byDepth ? 'block' : 'none';
+  });
+
+  // ---------- Filter tabel bukti tautan ----------
+  const evSearch = document.getElementById('evSearch');
+  if (evSearch) {
+    evSearch.addEventListener('input', function () {
+      const q = this.value.trim().toLowerCase();
+      document.querySelectorAll('#evTable tbody tr').forEach(function (tr) {
+        tr.style.display = tr.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+      });
+    });
+  }
+</script>
+</body>
+</html>
